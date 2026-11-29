@@ -1,7 +1,19 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "date": "2026-11-29",
+      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+      "url": "https://aihot.news/daily/2026-11-29",
+      "lead": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
+      "links": [
+        {
+          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+          "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
@@ -135,30 +147,6 @@
         {
           "title": "用户实测用 MiniCPM5-2B 在 Mac 上本地跑通体检报告分析",
           "url": "https://aihot.news/items/g3vdho0vzm8rzriiz5grruy3m"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿",
-      "url": "https://aihot.news/daily/2026-11-22",
-      "lead": "Anthropic 数学家 Levent Alpöge 周五宣布与 Claude 合作得到黎曼猜想及广义黎曼猜想的证明，证明以 Lean 语言分 14 个数据包发布，打印将超 25 万页。",
-      "links": [
-        {
-          "title": "Qwen4 Max 上线 Together AI，单次调用修复 Tornado 整仓 bug",
-          "url": "https://aihot.news/items/rlj39tzyujneo0u35iyrfb4uc"
-        },
-        {
-          "title": "Together AI 通报 2026 年 6-7 月 serverless 推理服务提示词泄露事件",
-          "url": "https://aihot.news/items/xqe6lbb5zsjp9xbsc1o912cs0"
-        },
-        {
-          "title": "Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿",
-          "url": "https://aihot.news/items/tje8i8y21ttk7jjmqet5bpxuq"
-        },
-        {
-          "title": "研究者向 AI 供应链埋入 200 万个金丝雀，揭露敏感数据泄露",
-          "url": "https://aihot.news/items/agm7klro03kcu9weuix1bt4su"
         }
       ]
     }

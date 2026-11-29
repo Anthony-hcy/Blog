@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "date": "2026-11-29",
+      "title": "博客说两年半：中文独立博客，在数据里是什么样",
+      "url": "https://jdzhao.com/blogtalk-data/"
+    },
     {
       "date": "2026-11-28",
       "title": "沉钝的温度",
@@ -31,11 +36,6 @@
       "date": "2026-11-23",
       "title": "损失厌恶：为何赚一点就跑、亏了死扛",
       "url": "https://ankuaifu.cn/2026/11/sun-shi-yan-wu-wei-he-zhuan-yi-dian-jiu-pao-kui-le-si-kang.html"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "高山蜂蜜：崖壁上挂着的一罐甜",
-      "url": "https://www.wushanren.com/wushanfood/80.html"
     }
   ]
 }
