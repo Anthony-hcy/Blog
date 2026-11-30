@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "date": "2026-11-30",
+      "title": "#1540 追寻阿勒泰的秋天",
+      "url": "https://ramble.imzh.me/1540/"
+    },
     {
       "date": "2026-11-29",
       "title": "博客说两年半：中文独立博客，在数据里是什么样",
@@ -31,11 +36,6 @@
       "date": "2026-11-24",
       "title": "《情绪星球》",
       "url": "https://citydatum.cn/archives/3582"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "损失厌恶：为何赚一点就跑、亏了死扛",
-      "url": "https://ankuaifu.cn/2026/11/sun-shi-yan-wu-wei-he-zhuan-yi-dian-jiu-pao-kui-le-si-kang.html"
     }
   ]
 }
