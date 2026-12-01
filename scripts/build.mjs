@@ -914,6 +914,9 @@ function loadPosts() {
         ? cleanInlineMarkers(String(data.excerpt))
         : excerptFrom(resolvedBody),
       banner: data.banner || '',
+      // 首页卡片封面裁切取景位置（object-position），如 "50% 15%"；
+      // 竖版/复合封面用它在 21:9 框里对准人脸或某一半，留空则默认居中。
+      bannerPosition: data.banner_position || '',
       body: resolvedBody,
     });
   }
@@ -1194,9 +1197,13 @@ ${extraScripts}
 
 // ---------- feed 条目 ----------
 function entryArticle(post) {
+  // 仅允许安全的 object-position 取值（数字/百分比/关键词），防止注入到 style 属性
+  const bpRaw = String(post.bannerPosition || '').trim();
+  const bp = /^[0-9a-zA-Z%. ]+$/.test(bpRaw) ? bpRaw : '';
+  const bpStyle = bp ? ` style="object-position:${bp}"` : '';
   const banner = post.banner
     ? `<a class="article-banner" href="${withBase(`/archives/${post.slug}/`)}">
-      <img src="${withBase(post.banner)}" alt="${post.title}" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+      <img src="${withBase(post.banner)}" alt="${post.title}" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"${bpStyle}>
       <span class="article-banner-shade" aria-hidden="true"></span>
       <h2 class="article-title article-title-overlay">${post.title}</h2>
     </a>`

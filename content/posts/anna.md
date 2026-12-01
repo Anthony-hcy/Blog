@@ -7,6 +7,7 @@ category: 小作文
 tags: [影评, 韩剧]
 excerpt: 人的一生，就是不断地在祛魅。
 banner: /assets/img/movies/p2874549469.webp
+banner_position: "50% 15%"
 draft: false
 ---
 
