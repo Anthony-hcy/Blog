@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
+    {
+      "date": "2026-12-01",
+      "title": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
+      "url": "https://aihot.news/daily/2026-12-01",
+      "lead": "Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。",
+      "links": [
+        {
+          "title": "字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成",
+          "url": "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3"
+        },
+        {
+          "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
+          "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns"
+        },
+        {
+          "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
+          "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd"
+        },
+        {
+          "title": "Claude projects 在 Team 和 Enterprise 套餐开启 beta",
+          "url": "https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "title": "今日安静，无大事发生",
@@ -110,30 +134,6 @@
         {
           "title": "OpenAI 与 Cisco 发布开源 Linux 运行时 Shirudo，让 Agent 无停机防御系统",
           "url": "https://aihot.news/items/d41p6k2h48zm8u2kl5xdzqx5h"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "title": "NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会",
-      "url": "https://aihot.news/daily/2026-11-24",
-      "lead": "NVIDIA 于 11 月 23 日宣布黄仁勋即刻复任总裁、CEO 及董事会成员，董事会一致投票通过，临时 CEO Colette Kress 继续担任 CFO。复职决定参考了美国政府高层意见，董事会认为其不构成国家安全风险，此前因黄仁勋成为外国情报行动目标而启动的独立董事调查将继续进行，董事会另设国家安全与出口管制委员会并招聘首席合规官。",
-      "links": [
-        {
-          "title": "智谱发布GLM-5.4：首个Loop Transformer架构旗舰模型开启泛Coding",
-          "url": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz"
-        },
-        {
-          "title": "Anthropic 推出 Claude Ship 测试版，自动完成 PR 审查、修复与审批",
-          "url": "https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks"
-        },
-        {
-          "title": "ChatGPT 推出面向日常对话优化的 GPT-6.2 Sol",
-          "url": "https://aihot.news/items/gl6fl6hsisrt26tg83li0j4gk"
-        },
-        {
-          "title": "Google Search AI Mode 支持连接 Google Wallet、Drive 和 Gemini 应用",
-          "url": "https://aihot.news/items/cyorgi8t8dm2fo6ee3b5a6qs2"
         }
       ]
     }

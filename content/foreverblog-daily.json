@@ -1,7 +1,17 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "【故事】静默宪法",
+      "url": "https://hexo.limour.top/the-silence-constitution"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "警惕“房产兼并”引发“大业主”垄断小区治理现象",
+      "url": "https://lawtee.com/article/major-owner-monopoly/"
+    },
     {
       "date": "2026-11-30",
       "title": "#1540 追寻阿勒泰的秋天",
@@ -26,16 +36,6 @@
       "date": "2026-11-26",
       "title": "北碚桃垭村",
       "url": "https://macin.org/2026/11/23/bei-pei-tao-wu-cun/"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "孩子近视，最怕一句「再观察」",
-      "url": "https://www.iliu.org/posts/child-myopia-wait-and-see/"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "《情绪星球》",
-      "url": "https://citydatum.cn/archives/3582"
     }
   ]
 }
