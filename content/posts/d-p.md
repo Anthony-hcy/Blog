@@ -6,7 +6,7 @@ type: post
 category: 小作文
 tags: [影评, 韩剧]
 excerpt: “要是他没来当兵，是不是就不会变成逃兵了呢？”“讲这有什么意义呢？”
-banner: /assets/img/movies/2026.12.01-01.jpg
+banner: /assets/img/d-p/2026.12.01-01.jpg
 draft: false
 ---
 
@@ -16,8 +16,8 @@ draft: false
 ((什么时候出第三季?))
 
 
-![[/assets/img/movies/2026.12.01-01.jpg]]
+![[2026.12.01-01.jpg]]
 
-![[/assets/img/movies/2026.12.01-02.jpg]]![[/assets/img/movies/2026.12.01-03.jpg]]
+![[2026.12.01-02.jpg]]![[2026.12.01-03.jpg]]
 
-![[/assets/img/movies/2026.12.01-04.jpg]]![[/assets/img/movies/2026.12.01-05.jpg]]![[/assets/img/movies/2026.12.01-06.jpg]]
+![[2026.12.01-04.jpg]]![[2026.12.01-05.jpg]]![[2026.12.01-06.jpg]]
