@@ -1,7 +1,7 @@
 ---
 title: 安娜
 date: 2026-11-21 19:40:00+08:00
-slug: post-1795261822133
+slug: anna
 type: post
 category: 小作文
 tags: [影评, 韩剧]

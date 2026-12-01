@@ -6,6 +6,7 @@ type: post
 category: 小作文
 tags: [影评, 韩剧]
 excerpt: “要是他没来当兵，是不是就不会变成逃兵了呢？”“讲这有什么意义呢？”
+banner: /assets/img/movies/2026.12.01-01.jpg
 draft: false
 ---
 
