@@ -16,8 +16,8 @@ draft: false
 ((什么时候出第三季?))
 
 
-![[2026.12.01-01.jpg]]
+![[/assets/img/movies/2026.12.01-01.jpg]]
 
-![[2026.12.01-02.jpg]]![[2026.12.01-03.jpg]]
+![[/assets/img/movies/2026.12.01-02.jpg]]![[/assets/img/movies/2026.12.01-03.jpg]]
 
-![[2026.12.01-04.jpg]]![[2026.12.01-05.jpg]]![[2026.12.01-06.jpg]]
+![[/assets/img/movies/2026.12.01-04.jpg]]![[/assets/img/movies/2026.12.01-05.jpg]]![[/assets/img/movies/2026.12.01-06.jpg]]
