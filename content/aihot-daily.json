@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+      "url": "https://aihot.news/daily/2026-12-02",
+      "lead": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+      "links": [
+        {
+          "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+          "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2"
+        },
+        {
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4"
+        },
+        {
+          "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+          "url": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst"
+        },
+        {
+          "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+          "url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "title": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
@@ -110,30 +134,6 @@
         {
           "title": "Pydantic AI 发布终端编码智能体 Pax 与 Harness beta，迈向 1.0",
           "url": "https://aihot.news/items/i5qr52169dlque8rb2sl4i5jo"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-      "url": "https://aihot.news/daily/2026-11-25",
-      "lead": "Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用，拥有自己的图标和窗口，底层 artifact 更新时应用自动同步。",
-      "links": [
-        {
-          "title": "Cognition 发布 SWE-2.1 及高速版 SWE-2.1 Lightning",
-          "url": "https://aihot.news/items/gflb0kkwzma61spkzpp1uxmrk"
-        },
-        {
-          "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-          "url": "https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx"
-        },
-        {
-          "title": "Anthropic 为 Claude 推出 Skills over MCP 公测及 Tasks、Elicitation 等更新",
-          "url": "https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9"
-        },
-        {
-          "title": "OpenAI 与 Cisco 发布开源 Linux 运行时 Shirudo，让 Agent 无停机防御系统",
-          "url": "https://aihot.news/items/d41p6k2h48zm8u2kl5xdzqx5h"
         }
       ]
     }

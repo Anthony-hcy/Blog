@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "圣寿寺：偷个大足不要钱的晚秋",
+      "url": "https://macin.org/2026/12/01/da-zu-sheng-shou-si/"
+    },
     {
       "date": "2026-12-02",
       "title": "【故事】静默宪法",
@@ -31,11 +36,6 @@
       "date": "2026-11-27",
       "title": "人生污点",
       "url": "https://ezo.biz/Diary/1856.html"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "北碚桃垭村",
-      "url": "https://macin.org/2026/11/23/bei-pei-tao-wu-cun/"
     }
   ]
 }
