@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "date": "2026-12-05",
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "url": "https://aihot.news/daily/2026-12-05",
+      "lead": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+      "links": [
+        {
+          "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+          "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa"
+        },
+        {
+          "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+          "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
+        },
+        {
+          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78"
+        },
+        {
+          "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+          "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
@@ -114,26 +138,6 @@
         {
           "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
           "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
-      "url": "https://aihot.news/daily/2026-11-28",
-      "lead": "作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次。",
-      "links": [
-        {
-          "title": "OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction",
-          "url": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw"
-        },
-        {
-          "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
-          "url": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx"
-        },
-        {
-          "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
-          "url": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc"
         }
       ]
     }

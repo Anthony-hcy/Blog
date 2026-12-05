@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "date": "2026-12-05",
+      "title": "无用命途：名不副实小商品，电视节目BGM",
+      "url": "https://blog.mfwt.top/index.php/archives/1755/"
+    },
     {
       "date": "2026-12-04",
       "title": "半岁碎记",
@@ -31,11 +36,6 @@
       "date": "2026-11-29",
       "title": "博客说两年半：中文独立博客，在数据里是什么样",
       "url": "https://jdzhao.com/blogtalk-data/"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "沉钝的温度",
-      "url": "https://www.xiangshitan.com/post/3535.html"
     }
   ]
 }
