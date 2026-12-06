@@ -1,141 +1,153 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-06",
+      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+      "url": "https://aihot.news/daily/2026-12-06",
+      "lead": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
+      "links": [
+        {
+          "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb"
+        },
+        {
+          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+        },
+        {
+          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+          "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "url": "https://aihot.news/daily/2026-12-05",
+      "lead": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+      "links": [
+        {
+          "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+          "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa"
+        },
+        {
+          "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+          "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
+        },
+        {
+          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78"
+        },
+        {
+          "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+          "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
+      "url": "https://aihot.news/daily/2026-12-04",
+      "lead": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。",
+      "links": [
+        {
+          "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
+          "url": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2"
+        },
+        {
+          "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
+          "url": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs"
+        },
+        {
+          "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
+          "url": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8"
+        },
+        {
+          "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
+          "url": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+      "url": "https://aihot.news/daily/2026-12-03",
+      "lead": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+      "links": [
+        {
+          "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+          "url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap"
+        },
+        {
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv"
+        },
+        {
+          "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+          "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g"
+        },
+        {
+          "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+          "url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+      "url": "https://aihot.news/daily/2026-12-02",
+      "lead": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+      "links": [
+        {
+          "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+          "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2"
+        },
+        {
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4"
+        },
+        {
+          "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+          "url": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst"
+        },
+        {
+          "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+          "url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
+      "url": "https://aihot.news/daily/2026-12-01",
+      "lead": "Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。",
+      "links": [
+        {
+          "title": "字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成",
+          "url": "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3"
+        },
+        {
+          "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
+          "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns"
+        },
+        {
+          "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
+          "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd"
+        },
+        {
+          "title": "Claude projects 在 Team 和 Enterprise 套餐开启 beta",
+          "url": "https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "title": "今日安静，无大事发生",
       "url": "https://aihot.news/daily/2026-11-30",
       "lead": "北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00，没有新的 AI 大事。",
       "links": []
-    },
-    {
-      "date": "2026-11-29",
-      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-      "url": "https://aihot.news/daily/2026-11-29",
-      "lead": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
-      "links": [
-        {
-          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
-      "url": "https://aihot.news/daily/2026-11-28",
-      "lead": "作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次。",
-      "links": [
-        {
-          "title": "OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction",
-          "url": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw"
-        },
-        {
-          "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
-          "url": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx"
-        },
-        {
-          "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
-          "url": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "title": "FT 报道 Nvidia 暂停向东南亚四国发运服务器",
-      "url": "https://aihot.news/daily/2026-11-27",
-      "lead": "据 FT 报道，Nvidia 已通知 Dell、Supermicro 等制造伙伴停止向马来西亚、新加坡、泰国和印尼发运服务器，原因是美国要求这些国家及巴西的先进 AI 芯片需申请许可。此前中国 AI 实验室通过当地云厂商租用 Nvidia 算力绕开直接出口禁令，云厂商现有 90 天证明无受限用户但缺乏申请指引；Nvidia 2025 年经新加坡部门入账 $104B，同比增长 72%。",
-      "links": [
-        {
-          "title": "蚂蚁 inclusionAI 开源 Ming-Image-0.2-Design 图像生成模型",
-          "url": "https://aihot.news/items/hdvt6wswzycj78wnr7r43xn6o"
-        },
-        {
-          "title": "OpenAI 测试私有推理功能",
-          "url": "https://aihot.news/items/lewbr91m3z1dyea1n7pbm3bnl"
-        },
-        {
-          "title": "FT 报道 Nvidia 暂停向东南亚四国发运服务器",
-          "url": "https://aihot.news/items/rlt60gq96bl1cf5b88o8rbj30"
-        },
-        {
-          "title": "OEMpocalypse Part 2：利用 Knox DualDAR 漏洞链 root Galaxy S23 与 S26 旗舰机",
-          "url": "https://aihot.news/items/g5yjacklnlbp3v51hkzciksjy"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法",
-      "url": "https://aihot.news/daily/2026-11-26",
-      "lead": "Anthropic 介绍如何将 Messages API 从 Python 迁移到 Rust，并把生产系统本身当作校验器。该 API 流量从 2024 年初到 2026 年秋增长约 1800 倍，迁移后每请求 CPU 降低约 70%，首 token 中位时间缩短约 20%，且未停服或冻结功能开发。",
-      "links": [
-        {
-          "title": "Sand.ai 发布 480B 视频模型 MAGI-2，作者实测称质量接近 Seedance 2.3 水准且价格仅为其 1/10",
-          "url": "https://aihot.news/items/u71y2i8e6zhwauu7gpuyxrp4z"
-        },
-        {
-          "title": "腾讯开源模型 Hy4 Flash 上线 Fireworks serverless",
-          "url": "https://aihot.news/items/dvu6olan4q58k1evvnp8t60t2"
-        },
-        {
-          "title": "千问APP免费开放千问Go打电话服务，经授权可代打电话和定时来电",
-          "url": "https://aihot.news/items/cebavio3uyjwli5r3imsuq1si"
-        },
-        {
-          "title": "Pydantic AI 发布终端编码智能体 Pax 与 Harness beta，迈向 1.0",
-          "url": "https://aihot.news/items/i5qr52169dlque8rb2sl4i5jo"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-      "url": "https://aihot.news/daily/2026-11-25",
-      "lead": "Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用，拥有自己的图标和窗口，底层 artifact 更新时应用自动同步。",
-      "links": [
-        {
-          "title": "Cognition 发布 SWE-2.1 及高速版 SWE-2.1 Lightning",
-          "url": "https://aihot.news/items/gflb0kkwzma61spkzpp1uxmrk"
-        },
-        {
-          "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-          "url": "https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx"
-        },
-        {
-          "title": "Anthropic 为 Claude 推出 Skills over MCP 公测及 Tasks、Elicitation 等更新",
-          "url": "https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9"
-        },
-        {
-          "title": "OpenAI 与 Cisco 发布开源 Linux 运行时 Shirudo，让 Agent 无停机防御系统",
-          "url": "https://aihot.news/items/d41p6k2h48zm8u2kl5xdzqx5h"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "title": "NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会",
-      "url": "https://aihot.news/daily/2026-11-24",
-      "lead": "NVIDIA 于 11 月 23 日宣布黄仁勋即刻复任总裁、CEO 及董事会成员，董事会一致投票通过，临时 CEO Colette Kress 继续担任 CFO。复职决定参考了美国政府高层意见，董事会认为其不构成国家安全风险，此前因黄仁勋成为外国情报行动目标而启动的独立董事调查将继续进行，董事会另设国家安全与出口管制委员会并招聘首席合规官。",
-      "links": [
-        {
-          "title": "智谱发布GLM-5.4：首个Loop Transformer架构旗舰模型开启泛Coding",
-          "url": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz"
-        },
-        {
-          "title": "Anthropic 推出 Claude Ship 测试版，自动完成 PR 审查、修复与审批",
-          "url": "https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks"
-        },
-        {
-          "title": "ChatGPT 推出面向日常对话优化的 GPT-6.2 Sol",
-          "url": "https://aihot.news/items/gl6fl6hsisrt26tg83li0j4gk"
-        },
-        {
-          "title": "Google Search AI Mode 支持连接 Google Wallet、Drive 和 Gemini 应用",
-          "url": "https://aihot.news/items/cyorgi8t8dm2fo6ee3b5a6qs2"
-        }
-      ]
     }
   ]
 }
