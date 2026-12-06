@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-06",
+      "title": "英语学习网站：7年前推荐的9个，我挨个回访了一遍",
+      "url": "https://www.sciencesoft.cn/english-learning-sites-7-year-revisit/"
+    },
     {
       "date": "2026-12-05",
       "title": "无用命途：名不副实小商品，电视节目BGM",
@@ -31,11 +36,6 @@
       "date": "2026-11-30",
       "title": "#1540 追寻阿勒泰的秋天",
       "url": "https://ramble.imzh.me/1540/"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "博客说两年半：中文独立博客，在数据里是什么样",
-      "url": "https://jdzhao.com/blogtalk-data/"
     }
   ]
 }

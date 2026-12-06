@@ -1,7 +1,27 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-06",
+      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+      "url": "https://aihot.news/daily/2026-12-06",
+      "lead": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
+      "links": [
+        {
+          "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb"
+        },
+        {
+          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+        },
+        {
+          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+          "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
@@ -128,18 +148,6 @@
       "url": "https://aihot.news/daily/2026-11-30",
       "lead": "北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00，没有新的 AI 大事。",
       "links": []
-    },
-    {
-      "date": "2026-11-29",
-      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-      "url": "https://aihot.news/daily/2026-11-29",
-      "lead": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
-      "links": [
-        {
-          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s"
-        }
-      ]
     }
   ]
 }
