@@ -602,11 +602,31 @@ function tryMakeThumbnails() {
   if (made) console.log(`图片：已生成 ${made} 个缩略图（小屏加载更快、手机不卡）`);
 }
 
-// 每行最多 3 张（与原站 photoset 布局一致），flex 每行归一化到 100
-function groupPhotos(figures) {
+// 同一段落里连着写的图片 → 并排相框（Obsidian 里 ![[a]]![[b]]![[c]] 的语义）。
+// perRow 控制「每行最多几张」，超过就按组均分成多行（如 5→3+2、6→3+3），避免图片被压得过窄。
+//   · 文章页传 4：连写 4 张时整组并排一行（以前固定 3 张/行，第 4 张会换行、底下空一大块，已修正）。
+//   · 说说页 / 首页 memo 用默认 3：保持微信式 3 列方图九宫格，不受本次改动影响。
+function groupPhotos(figures, perRow = 3) {
+  const per = Math.max(1, Math.floor(perRow) || 3);
+  const n = figures.length;
   const rows = [];
-  for (let i = 0; i < figures.length; i += 3) {
-    const row = figures.slice(i, i + 3);
+  const rowCount = Math.max(1, Math.ceil(n / per));
+  if (rowCount <= 1) {
+    rows.push(figures.slice());
+  } else {
+    // 均分：各行张数尽量相等（多出来的 1 张给前面的行）
+    const base = Math.floor(n / rowCount);
+    let extra = n - base * rowCount;
+    let idx = 0;
+    for (let r = 0; r < rowCount; r++) {
+      const take = base + (extra > 0 ? 1 : 0);
+      if (extra > 0) extra--;
+      rows.push(figures.slice(idx, idx + take));
+      idx += take;
+    }
+  }
+  // flex 按真实宽高比归一化到 100（横图占更宽、竖图占更窄，整行铺满不裁剪）
+  for (const row of rows) {
     let total = 0;
     row.forEach(f => {
       const dim = imageSize(f.src || '');
@@ -618,7 +638,6 @@ function groupPhotos(figures) {
       const raw = f.w && f.h ? (f.w / f.h) * 100 : 100;
       f.flex = Math.round((raw / total) * 10000) / 100;
     });
-    rows.push(row);
   }
   return rows;
 }
@@ -633,8 +652,8 @@ function figuresFromHtml(html) {
     });
 }
 
-function photosetHtml(figures) {
-  return `<div class="photoset">${groupPhotos(figures).map(row =>
+function photosetHtml(figures, perRow = 3) {
+  return `<div class="photoset">${groupPhotos(figures, perRow).map(row =>
     `<div class="photos">${row.map(f => f.html.replace(/flex: [\d.]+/, `flex: ${f.flex}`)).join('')}</div>`
   ).join('')}</div>`;
 }
@@ -649,7 +668,7 @@ function wrapFigureRuns(html) {
   // 否则 [\s\S]*?</figure> 会回溯穿过文字段落，把前面单图段落整段吸进后面的相框（图位置错乱）。
   return html.replace(
     /<p>(?:\s|<br\s*\/?>)*(?:<figure class="pswp-item[^"]*"(?:(?!<\/p>|<p>)[\s\S])*?<\/figure>(?:\s|<br\s*\/?>)*){1,}<\/p>/g,
-    (block) => photosetHtml(figuresFromHtml(block))
+    (block) => photosetHtml(figuresFromHtml(block), 4)
   );
 }
 
@@ -663,7 +682,7 @@ function splitFigureParagraphs(html) {
   return html.replace(re, (block, figs, rest) => {
     const text = String(rest).replace(/^(?:\s|<br\s*\/?>)+/, '').trim();
     if (!text) return block; // 纯图段落交给 wrapFigureRuns
-    return photosetHtml(figuresFromHtml(figs)) + '<p>' + text + '</p>';
+    return photosetHtml(figuresFromHtml(figs), 4) + '<p>' + text + '</p>';
   });
 }
 
