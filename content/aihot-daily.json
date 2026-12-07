@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "date": "2026-12-07",
+      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+      "url": "https://aihot.news/daily/2026-12-07",
+      "lead": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
+      "links": [
+        {
+          "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+          "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
+        },
+        {
+          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+          "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
+        },
+        {
+          "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+          "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
+        },
+        {
+          "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+          "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
@@ -141,13 +165,6 @@
           "url": "https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu"
         }
       ]
-    },
-    {
-      "date": "2026-11-30",
-      "title": "今日安静，无大事发生",
-      "url": "https://aihot.news/daily/2026-11-30",
-      "lead": "北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00，没有新的 AI 大事。",
-      "links": []
     }
   ]
 }
