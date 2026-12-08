@@ -83,6 +83,12 @@ SETTINGS_FRIENDS_LINKS: {
         ["宙と木", "https://koimsurai.com/", "https://koimsurai.com/favicon.svg", "rss.xml"],
         # 2026-11-20 新增：Victor42（Hugo + IPFS/eth.limo，RSS 在 /index.xml）
         ["Victor42", "https://victor42.eth.limo/", "https://cdn.victor42.work/assets/favicon.ico", "index.xml"],
+
+        # 2026-12-08 新增：瓦匠不舟（RSS 在 /rss.xml）
+        ["瓦匠不舟", "https://airy.ink/", "https://airy.ink/favicon.ico", "rss.xml"],
+
+        # 2026-12-08 新增：木易庐陵（WordPress，RSS 在 /feed/）
+        ["木易庐陵", "https://muyiluling.com/", "https://cdn.nodeimage.com/i/VPnekVYm4c09AgHjSaGNp6GlY0EYFCkr.svg", "feed/"],
     ]
 }
 
