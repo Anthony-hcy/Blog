@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "向云端｜西南自驾16 - 曲靖",
+      "url": "https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html"
+    },
     {
       "date": "2026-12-07",
       "title": "一场自以为是的偶遇",
@@ -31,11 +36,6 @@
       "date": "2026-12-02",
       "title": "【故事】静默宪法",
       "url": "https://hexo.limour.top/the-silence-constitution"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "警惕“房产兼并”引发“大业主”垄断小区治理现象",
-      "url": "https://lawtee.com/article/major-owner-monopoly/"
     }
   ]
 }

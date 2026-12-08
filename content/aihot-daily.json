@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+      "url": "https://aihot.news/daily/2026-12-08",
+      "lead": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+      "links": [
+        {
+          "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+          "url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p"
+        },
+        {
+          "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+          "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh"
+        },
+        {
+          "title": "千问创作首发上线阿里视频生成大模型 HappyWan",
+          "url": "https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud"
+        },
+        {
+          "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+          "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
@@ -139,30 +163,6 @@
         {
           "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
           "url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
-      "url": "https://aihot.news/daily/2026-12-01",
-      "lead": "Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。",
-      "links": [
-        {
-          "title": "字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成",
-          "url": "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3"
-        },
-        {
-          "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-          "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns"
-        },
-        {
-          "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-          "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd"
-        },
-        {
-          "title": "Claude projects 在 Team 和 Enterprise 套餐开启 beta",
-          "url": "https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu"
         }
       ]
     }
