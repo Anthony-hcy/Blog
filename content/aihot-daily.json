@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+      "url": "https://aihot.news/daily/2026-12-09",
+      "lead": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+      "links": [
+        {
+          "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+          "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop"
+        },
+        {
+          "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+          "url": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q"
+        },
+        {
+          "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
+          "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5"
+        },
+        {
+          "title": "纽约时报起诉 SpaceX 称 Grok 侵权使用其新闻内容",
+          "url": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
@@ -139,30 +163,6 @@
         {
           "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
           "url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
-      "url": "https://aihot.news/daily/2026-12-02",
-      "lead": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
-      "links": [
-        {
-          "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
-          "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2"
-        },
-        {
-          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
-          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4"
-        },
-        {
-          "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
-          "url": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst"
-        },
-        {
-          "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
-          "url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h"
         }
       ]
     }

@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "夏日假期",
+      "url": "https://louisfiy.com/doc/p20261207/"
+    },
     {
       "date": "2026-12-08",
       "title": "向云端｜西南自驾16 - 曲靖",
@@ -31,11 +36,6 @@
       "date": "2026-12-03",
       "title": "圣寿寺：偷个大足不要钱的晚秋",
       "url": "https://macin.org/2026/12/01/da-zu-sheng-shou-si/"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "【故事】静默宪法",
-      "url": "https://hexo.limour.top/the-silence-constitution"
     }
   ]
 }
