@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-10",
+      "title": "西藏十一日",
+      "url": "https://blog.itswincer.com/posts/eleven-days-in-tibet/"
+    },
     {
       "date": "2026-12-09",
       "title": "夏日假期",
@@ -31,11 +36,6 @@
       "date": "2026-12-04",
       "title": "半岁碎记",
       "url": "https://tch.cool/archives/NfWnKBd6"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "圣寿寺：偷个大足不要钱的晚秋",
-      "url": "https://macin.org/2026/12/01/da-zu-sheng-shou-si/"
     }
   ]
 }

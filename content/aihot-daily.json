@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-10",
+      "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+      "url": "https://aihot.news/daily/2026-12-10",
+      "lead": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。",
+      "links": [
+        {
+          "title": "Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode",
+          "url": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi"
+        },
+        {
+          "title": "Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型",
+          "url": "https://aihot.news/items/wd9ocbtzpxyw2u651kk63jz5h"
+        },
+        {
+          "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+          "url": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss"
+        },
+        {
+          "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
+          "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
@@ -139,30 +163,6 @@
         {
           "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
           "url": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
-      "url": "https://aihot.news/daily/2026-12-03",
-      "lead": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
-      "links": [
-        {
-          "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
-          "url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap"
-        },
-        {
-          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
-          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv"
-        },
-        {
-          "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
-          "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g"
-        },
-        {
-          "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
-          "url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3"
         }
       ]
     }
