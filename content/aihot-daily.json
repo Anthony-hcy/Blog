@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+      "url": "https://aihot.news/daily/2026-12-11",
+      "lead": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。",
+      "links": [
+        {
+          "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
+          "url": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet"
+        },
+        {
+          "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+          "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6"
+        },
+        {
+          "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
+          "url": "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn"
+        },
+        {
+          "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+          "url": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "title": "Google 宣布 Gemini agent for business 今日起全球推出",
@@ -139,30 +163,6 @@
         {
           "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
           "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
-      "url": "https://aihot.news/daily/2026-12-04",
-      "lead": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。",
-      "links": [
-        {
-          "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
-          "url": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2"
-        },
-        {
-          "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
-          "url": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs"
-        },
-        {
-          "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
-          "url": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8"
-        },
-        {
-          "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
-          "url": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0"
         }
       ]
     }
