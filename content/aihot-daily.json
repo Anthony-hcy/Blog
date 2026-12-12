@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "date": "2026-12-12",
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "url": "https://aihot.news/daily/2026-12-12",
+      "lead": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。",
+      "links": [
+        {
+          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+          "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d"
+        },
+        {
+          "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+          "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h"
+        },
+        {
+          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+          "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph"
+        },
+        {
+          "title": "Artificial Analysis 评测 GPT-6.3 Astra：智能指数仅次于 Claude Fable 5.2，单任务成本约低 4 倍",
+          "url": "https://aihot.news/items/q2vsuwygfjp2wdqzqwnnd6iwj"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
@@ -139,30 +163,6 @@
         {
           "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
           "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
-      "url": "https://aihot.news/daily/2026-12-05",
-      "lead": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
-      "links": [
-        {
-          "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
-          "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa"
-        },
-        {
-          "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
-          "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
-        },
-        {
-          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78"
-        },
-        {
-          "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
-          "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu"
         }
       ]
     }
