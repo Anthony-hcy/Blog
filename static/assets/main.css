@@ -237,7 +237,7 @@ a { color: inherit; text-decoration: none; }
   filter: saturate(1) contrast(1);
 }
 .entry-article .article-meta {
-  margin-top: 14px;
+  margin-top: 6px;
   font-size: 1rem;
   font-family: var(--mono);
   color: var(--text-3);
