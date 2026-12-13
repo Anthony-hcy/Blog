@@ -197,3 +197,6 @@ figure.pswp-item.live-photo {
 }
 .music-player__link:hover { opacity: 1; text-decoration: underline; }
 .music-player__link i { font-size: 11px; }
+
+/* ===== About Me 点赞按钮：正文下方居中（复用 .article-like-row 布局） ===== */
+.about-like-row { justify-content: center; }

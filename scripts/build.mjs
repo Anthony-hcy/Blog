@@ -981,8 +981,7 @@ function headHtml(title, { bodyData = '', extraHead = '', pageType = '', pagePat
   <!-- 字体 CSS 异步加载：不阻塞首屏渲染；preload 优先拉取，就绪后切换为 stylesheet -->
   <link rel="preload" as="style" href="https://registry.npmmirror.com/lxgw-wenkai-screen-webfont/1.7.0/files/lxgwwenkaiscreen.css" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://registry.npmmirror.com/lxgw-wenkai-screen-webfont/1.7.0/files/lxgwwenkaiscreen.css"></noscript>`;
-  const remoteAssets = localOnly ? fontAssets : fontAssets + `
-  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>`;
+  const remoteAssets = fontAssets;
   return `<!DOCTYPE html>
 <html lang="${site.lang}" data-exsearch-api="${withBase(`/${EXSEARCH_HASH}.json`)}">
 <head>
@@ -1255,8 +1254,6 @@ function entryArticle(post) {
     <p class="article-excerpt">${post.excerpt}</p>
     <div class="article-meta">
       <span>${post.dateText}</span>
-      <span class="article-meta-spacer"></span>
-      ${likeButton(post.slug)}${viewsBadge(post.slug)}
     </div>
   </div>`;
 }
@@ -1291,11 +1288,6 @@ function entryMemo(post) {
         <strong>${escapeHtml(site.author)}</strong>
         <span>${post.dateText}</span>
       </div>
-      ${(() => {
-        // 点赞/浏览量放在作者+日期同一行的右侧：不占新行，卡片底部到正文/图片为止
-        const metrics = `${likeButton(post.slug)}${viewsBadge(post.slug)}`;
-        return metrics ? `<div class="memo-metrics memo-metrics--head">${metrics}</div>` : '';
-      })()}
     </div>
     ${contentBlock}
     ${post.location ? `<div class="memo-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>${escapeHtml(post.location)}</div>` : ''}
@@ -1348,8 +1340,7 @@ function buildIndexPage(posts, pageIndex, totalPages) {
   ${entries}
 </main>
 <div class="stream-status stream-status-bottom" id="stream-status-bottom" data-state="${pageIndex >= totalPages ? 'end' : 'idle'}" aria-live="polite">${statusText}</div>
-` + shellEnd(`<script defer src="${withBase(`/assets/js/like.js?v=${hashAssetFile('assets/js/like.js')}`)}"></script>
-<script type="module" src="${withBase(`/assets/js/index.js?v=${hashAssetFile('assets/js/index.js')}`)}"></script>`);
+` + shellEnd(`<script type="module" src="${withBase(`/assets/js/index.js?v=${hashAssetFile('assets/js/index.js')}`)}"></script>`);
   return html;
 }
 
@@ -1479,8 +1470,7 @@ function buildPostPage(post, prev, next) {
   }).replace(/</g, '\\u003c');
   const scripts = `<script defer src="${withBase(`/assets/katex/katex.min.js`)}"></script>
 <script defer src="${withBase(`/assets/katex/auto-render.min.js`)}"></script>
-<script type="module" src="${withBase(`/assets/js/post.js?v=${hashAssetFile('assets/js/post.js')}`)}"></script>
-<script defer src="${withBase(`/assets/js/like.js?v=${hashAssetFile('assets/js/like.js')}`)}"></script>`;
+<script type="module" src="${withBase(`/assets/js/post.js?v=${hashAssetFile('assets/js/post.js')}`)}"></script>`;
   const html = headHtml(`${post.title} - ${site.name}`, {
     pageType: 'post',
     pagePath: `/archives/${post.slug}/`,
@@ -1505,7 +1495,6 @@ function buildPostPage(post, prev, next) {
     <span class="author">${escapeHtml(site.author)}</span>
     <span class="reading-time"><span class="char-count">${charCountText}</span><span class="meta-dot" aria-hidden="true">·</span>${readMinutes} 分钟</span>
     <span class="article-meta-spacer"></span>
-    ${likeButton(post.slug)}<span class="index-metric-btn index-metric-static pageview" aria-label="View count"><i class="fa-regular fa-eye" aria-hidden="true"></i><span id="busuanzi_value_page_pv">…</span></span>
     <a class="index-metric-btn js-auth-edit" href="${withBase(`/portal.html?tab=edit&slug=${post.slug}`)}" target="_self" style="display:none"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></a>
   </div>
 </header>
@@ -1527,8 +1516,7 @@ function buildMemoPage(post, prev, next) {
     .replace(/<p>(?:\s|<br\s*\/?>)*<\/p>/gi, '')
     .trim();
   const photosHtml = figures.length ? photosetHtml(figures) : '';
-  const scripts = `<script type="module" src="${withBase(`/assets/js/post.js?v=${hashAssetFile('assets/js/post.js')}`)}"></script>
-<script defer src="${withBase(`/assets/js/like.js?v=${hashAssetFile('assets/js/like.js')}`)}"></script>`;
+  const scripts = `<script type="module" src="${withBase(`/assets/js/post.js?v=${hashAssetFile('assets/js/post.js')}`)}"></script>`;
   // 标题：memo 的 post.title 常是占位符（如 "memo"），直接拼会出现「memo - Haelcy」这种标签页标题
   const pageTitle = post.title && post.title !== 'memo'
     ? `${post.title} - ${site.name}`
@@ -1552,7 +1540,6 @@ function buildMemoPage(post, prev, next) {
   <div class="memo-meta">
     <span>${post.dateText}</span>
     <span class="memo-meta-spacer"></span>
-    ${likeButton(post.slug)}<span class="index-metric-btn index-metric-static pageview" aria-label="View count"><i class="fa-regular fa-eye" aria-hidden="true"></i><span id="busuanzi_value_page_pv">…</span></span>
     <a class="index-metric-btn js-auth-edit" href="${withBase(`/portal.html?tab=edit&slug=${post.slug}`)}" target="_self" style="display:none"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></a>
   </div>
 </div>
@@ -2230,7 +2217,8 @@ function buildAboutPage() {
   const chronicleSection = buildChronicleSection();
   const scripts = `<script defer src="${withBase(`/assets/katex/katex.min.js`)}"></script>
 <script defer src="${withBase(`/assets/katex/auto-render.min.js`)}"></script>
-<script type="module" src="${withBase(`/assets/js/about.js?v=${hashAssetFile('assets/js/about.js')}`)}"></script>`;
+<script type="module" src="${withBase(`/assets/js/about.js?v=${hashAssetFile('assets/js/about.js')}`)}"></script>
+<script defer src="${withBase(`/assets/js/like.js?v=${hashAssetFile('assets/js/like.js')}`)}"></script>`;
   const html = headHtml(`About - ${site.name}`, { pagePath: '/about/', extraHead: katexHead() + (chronicleSection ? CHRONICLE_CSS + CHRONICLE_TABS_CSS : '') + ARCHIVE_CONFETTI_CSS }) + buildArchiveConfetti() + shellStart() + `
 <div class="about-page">
 <div class="about-flower" aria-hidden="true">
@@ -2245,6 +2233,7 @@ function buildAboutPage() {
   <article class="about-intro article-body pswp-gallery">
     ${bodyHtml}
   </article>
+  <div class="article-like-row about-like-row">${likeButton('about')}</div>
 </section>
 <section class="about-section js-about-stats" data-running-since="${site.since}" data-tracked-urls='${JSON.stringify(trackedUrls)}'>
   <div class="about-section-head">
@@ -2270,11 +2259,6 @@ function buildAboutPage() {
       <p class="about-stat-label">Words</p>
       <p class="about-stat-value">${aboutWordsParts().value}<small>${aboutWordsParts().unit}</small></p>
       <p class="about-stat-meta">Posts &amp; memos</p>
-    </article>
-    <article class="about-stat-card">
-      <p class="about-stat-label">Views</p>
-      <p class="about-stat-value js-about-views" id="busuanzi_value_site_pv">--</p>
-      <p class="about-stat-meta">Tracked pageviews</p>
     </article>
   </div>
 </section>
