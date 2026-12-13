@@ -196,7 +196,7 @@ a { color: inherit; text-decoration: none; }
   overflow: hidden;
  }
 .entry-article .article-excerpt {
-  margin-top: 10px;
+  margin-top: 6px;
   line-height: 1.7;
   color: var(--text-2);
 }
@@ -208,7 +208,7 @@ a { color: inherit; text-decoration: none; }
   border-radius: 8px;
   overflow: hidden;
   background: var(--surface);
-  aspect-ratio: 21 / 9;
+  aspect-ratio: 16 / 9;
   transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
 }
 .entry-article .article-banner img {
@@ -3096,14 +3096,16 @@ body:not([data-reading-progress]) .reading-progress { display: none; }
   box-shadow: 0 1px 0 var(--rule);
 }
 
-/* 5) 断行更讲究：标题均衡断行，正文避免最后一行只剩一两个字（孤字） */
+/* 5) 断行：标题用 balance 让长标题更匀；正文用默认断行。
+   正文此前用过 text-wrap: pretty，但它在中文下会把首行拆短、把末行挤成孤字，
+   反而出现「奇怪换行」（首行右侧留大空、末行只剩 2~3 字），故正文改回 normal。 */
 .article-body h2,
 .article-body h3,
 .entry-article h1,
 .archive-title,
 .entry-memo .memo-byline + .memo-content p { text-wrap: balance; }
 .article-body p,
-.memo-content p { text-wrap: pretty; }
+.memo-content p { text-wrap: normal; }
 /* ==========================================================================
    第七轮（2026-11-05）：回顶浮动 / 归档折叠 / 图片占位 / 滚动条配色
    ========================================================================== */
