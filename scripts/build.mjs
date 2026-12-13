@@ -165,6 +165,11 @@ renderer.image = (token) => {
   // 先归一化：正文里可能残留历史 /Blog/ 前缀（见 stripBase），剥掉后交给下游各 helper
   const href = stripBase((token && token.href) || '');
   const text = (token && token.text) || '';
+  // Obsidian 尺寸语法：resolveObsidianEmbeds 会把 ![[img|500]] / ![[img|500x300]]
+  // 写进 markdown 图片的 title（"sz:500" / "sz:500x300"），这里读出来用于限制宽度。
+  const szm = /^sz:(\d+)(?:x(\d+))?$/.exec(String((token && token.title) || '').trim());
+  const widthPx = szm ? (parseInt(szm[1], 10) || 0) : 0;
+  const heightPx = szm && szm[2] ? (parseInt(szm[2], 10) || 0) : 0;
   const dim = imageSize(href);
   const sizeAttrs = dim
     ? ` data-pswp-width="${dim.width}" data-pswp-height="${dim.height}"`
@@ -173,7 +178,12 @@ renderer.image = (token) => {
   // 真实宽高比放在 <img> 上：width:100% + aspect-ratio → 图片高度确定（宽/比例），
   // photoset 并排时行高由图片比例撑开，横图完整显示、不被 cover 裁剪。
   // 不放 figure 上，避免 flex stretch 与百分比高度的循环解析（浏览器对 sizes=auto 图片的行高怪癖）。
-  const imgRatioAttr = dim ? ` style="aspect-ratio: ${dim.width} / ${dim.height}"` : '';
+  let imgStyle = dim ? `aspect-ratio: ${dim.width} / ${dim.height}` : '';
+  if (widthPx) {
+    imgStyle += `; width: ${widthPx}px; max-width: 100%;`;
+    imgStyle += heightPx ? ` height: ${heightPx}px;` : ' height: auto;';
+  }
+  const imgRatioAttr = imgStyle ? ` style="${imgStyle}"` : '';
   // 同时补 width/height 属性：浏览器在图片下载前即可按属性算出占位高度，
   // 慢网下不再出现「先塌成 0 高、图到了再撑开」的整页跳动（CLS）。
   const dimAttrs = dim ? ` width="${dim.width}" height="${dim.height}"` : '';
@@ -191,7 +201,8 @@ renderer.image = (token) => {
   const srcsetAttr = thumb
     ? ` srcset="${withBase(thumb)} 480w, ${fullSrc} ${dim ? dim.width : 1024}w" sizes="auto"`
     : '';
-  return `<figure class="pswp-item${liveClass}"${avcAttr} style="flex: ${flex}"${sizeAttrs}><img loading="lazy" decoding="async"${dimAttrs}${imgRatioAttr}${srcsetAttr} referrerpolicy="no-referrer" src="${fullSrc}" alt="${escapeHtml(text)}" />${videoTag}</figure>`;
+  const figWidthStyle = widthPx ? `; max-width: ${widthPx}px` : '';
+  return `<figure class="pswp-item${liveClass}"${avcAttr} style="flex: ${flex}${figWidthStyle}"${sizeAttrs}><img loading="lazy" decoding="async"${dimAttrs}${imgRatioAttr}${srcsetAttr} referrerpolicy="no-referrer" src="${fullSrc}" alt="${escapeHtml(text)}" />${videoTag}</figure>`;
 };
 
 // ---------- 自定义行内标记：((补充说明)) → 灰色小字 ----------
@@ -764,7 +775,16 @@ function resolveObsidianEmbeds(body, slug) {
     return body;
   }
   return body.replace(/!\[\[([^\]]+)\]\]/g, function (whole, name) {
-    const base = name.trim().split('|')[0]; // 兼容 ![[img|500]] 的尺寸写法（忽略尺寸）
+    // Obsidian 双链尺寸语法：![[img|500]] 宽 500（高按比例）；![[img|500x300]] 宽高各 500/300；
+    // 管道后若不是数字则当作 alt 文本。
+    const rawName = name.trim();
+    const bar = rawName.indexOf('|');
+    const base = (bar >= 0 ? rawName.slice(0, bar) : rawName).trim();
+    const sizeRaw = bar >= 0 ? rawName.slice(bar + 1).trim() : '';
+    const szm = /^(\d+)(?:x(\d+))?$/.exec(sizeRaw);
+    const altRaw = (!szm && sizeRaw) ? sizeRaw.replace(/[\[\]]/g, '') : '';
+    const titlePart = szm ? ` "sz:${szm[1]}${szm[2] ? 'x' + szm[2] : ''}"` : '';
+    const mdImg = (href) => `![${altRaw}](<${href}>${titlePart})`;
     const stem = base.replace(/\.[a-z0-9]+$/i, ''); // 双链带扩展名但文件被转成其他格式时，尝试替换扩展名
     const candidates = [base];
     for (const ext of IMG_EXTS) {
@@ -776,13 +796,13 @@ function resolveObsidianEmbeds(body, slug) {
         // 不在这里拼 ?v= 指纹：renderer.image 会对所有图片统一加指纹并读取尺寸/缩略图/实况视频，
         // 提前拼上指纹会导致后三者读取失败（URL 带查询串找不到文件）
         const href = withBase('/assets/img/' + slug + '/') + cand;
-        return `![](<${href}>)`;
+        return mdImg(href);
       }
     }
     for (const cand of candidates) {
       if (galleryFiles && galleryFiles.has(cand)) {
         const href = withBase('/assets/img/gallery/') + cand;
-        return `![](<${href}>)`;
+        return mdImg(href);
       }
     }
     buildErrors.push(`双链图片未找到：static/assets/img/${slug}/${name}（gallery 目录里也没有）`);
