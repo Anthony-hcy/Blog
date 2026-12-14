@@ -1,7 +1,23 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "date": "2026-12-14",
+      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "url": "https://aihot.news/daily/2026-12-14",
+      "lead": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+      "links": [
+        {
+          "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+          "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
+        },
+        {
+          "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+          "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
@@ -143,30 +159,6 @@
         {
           "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
           "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
-      "url": "https://aihot.news/daily/2026-12-07",
-      "lead": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
-      "links": [
-        {
-          "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
-          "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
-        },
-        {
-          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-          "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
-        },
-        {
-          "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
-          "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
-        },
-        {
-          "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
-          "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
         }
       ]
     }
