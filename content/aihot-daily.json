@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+      "url": "https://aihot.news/daily/2026-12-15",
+      "lead": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
+      "links": [
+        {
+          "title": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用",
+          "url": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj"
+        },
+        {
+          "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+          "url": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6"
+        },
+        {
+          "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+          "url": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo"
+        },
+        {
+          "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+          "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
@@ -135,30 +159,6 @@
         {
           "title": "纽约时报起诉 SpaceX 称 Grok 侵权使用其新闻内容",
           "url": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
-      "url": "https://aihot.news/daily/2026-12-08",
-      "lead": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
-      "links": [
-        {
-          "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
-          "url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p"
-        },
-        {
-          "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
-          "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh"
-        },
-        {
-          "title": "千问创作首发上线阿里视频生成大模型 HappyWan",
-          "url": "https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud"
-        },
-        {
-          "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
-          "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
         }
       ]
     }

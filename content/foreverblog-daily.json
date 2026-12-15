@@ -1,7 +1,17 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "地震",
+      "url": "https://bsay.de/life/earthquake-countdown.html"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "奥克西塔尼漫游记",
+      "url": "https://www.xianrenlife.com/2026/12/blog-post.html"
+    },
     {
       "date": "2026-12-14",
       "title": "坐牢难，但出狱其实更难:如果你犯罪了，你会面临什么样的人生",
@@ -26,16 +36,6 @@
       "date": "2026-12-10",
       "title": "西藏十一日",
       "url": "https://blog.itswincer.com/posts/eleven-days-in-tibet/"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "夏日假期",
-      "url": "https://louisfiy.com/doc/p20261207/"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "向云端｜西南自驾16 - 曲靖",
-      "url": "https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html"
     }
   ]
 }
