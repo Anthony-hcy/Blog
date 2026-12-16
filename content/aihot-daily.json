@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+      "url": "https://aihot.news/daily/2026-12-16",
+      "lead": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。",
+      "links": [
+        {
+          "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+          "url": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd"
+        },
+        {
+          "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
+          "url": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9"
+        },
+        {
+          "title": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型",
+          "url": "https://aihot.news/items/xaqp50jp6faxjsypexkf1kgu5"
+        },
+        {
+          "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
+          "url": "https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
@@ -135,30 +159,6 @@
         {
           "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
           "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
-      "url": "https://aihot.news/daily/2026-12-09",
-      "lead": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
-      "links": [
-        {
-          "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
-          "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop"
-        },
-        {
-          "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
-          "url": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q"
-        },
-        {
-          "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
-          "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5"
-        },
-        {
-          "title": "纽约时报起诉 SpaceX 称 Grok 侵权使用其新闻内容",
-          "url": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7"
         }
       ]
     }
