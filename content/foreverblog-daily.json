@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "程序员去摆摊：52天营业数据复盘",
+      "url": "https://www.youdiandongxi.com/article/stall-dataview.html"
+    },
     {
       "date": "2026-12-16",
       "title": "地震",
@@ -31,11 +36,6 @@
       "date": "2026-12-11",
       "title": "千佛崖：大足一处没人看的石刻",
       "url": "https://macin.org/2026/12/09/da-zu-qian-fo-ya/"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "西藏十一日",
-      "url": "https://blog.itswincer.com/posts/eleven-days-in-tibet/"
     }
   ]
 }

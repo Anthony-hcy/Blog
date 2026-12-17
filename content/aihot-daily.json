@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "url": "https://aihot.news/daily/2026-12-17",
+      "lead": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
+      "links": [
+        {
+          "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+          "url": "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3"
+        },
+        {
+          "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+          "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n"
+        },
+        {
+          "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+          "url": "https://aihot.news/items/lfc8mef83mg3h5azkg983pf1g"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+          "url": "https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
@@ -135,30 +159,6 @@
         {
           "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
           "url": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Google 宣布 Gemini agent for business 今日起全球推出",
-      "url": "https://aihot.news/daily/2026-12-10",
-      "lead": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。",
-      "links": [
-        {
-          "title": "Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode",
-          "url": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi"
-        },
-        {
-          "title": "Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型",
-          "url": "https://aihot.news/items/wd9ocbtzpxyw2u651kk63jz5h"
-        },
-        {
-          "title": "Google 宣布 Gemini agent for business 今日起全球推出",
-          "url": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss"
-        },
-        {
-          "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
-          "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
         }
       ]
     }
