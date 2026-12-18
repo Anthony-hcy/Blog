@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "母亲",
+      "url": "https://aqzx.com/blog_view.asp?id=71"
+    },
     {
       "date": "2026-12-17",
       "title": "程序员去摆摊：52天营业数据复盘",
@@ -31,11 +36,6 @@
       "date": "2026-12-12",
       "title": "经济期刊 JDE 随国人发表增多而变水了吗？",
       "url": "https://blog.huaxiangshan.com/zh-cn/posts/jde_w/"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "千佛崖：大足一处没人看的石刻",
-      "url": "https://macin.org/2026/12/09/da-zu-qian-fo-ya/"
     }
   ]
 }

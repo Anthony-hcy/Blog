@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "url": "https://aihot.news/daily/2026-12-18",
+      "lead": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。",
+      "links": [
+        {
+          "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+          "url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562"
+        },
+        {
+          "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+          "url": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c"
+        },
+        {
+          "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
+          "url": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1"
+        },
+        {
+          "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
+          "url": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
@@ -135,30 +159,6 @@
         {
           "title": "Artificial Analysis 评测 GPT-6.3 Astra：智能指数仅次于 Claude Fable 5.2，单任务成本约低 4 倍",
           "url": "https://aihot.news/items/q2vsuwygfjp2wdqzqwnnd6iwj"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
-      "url": "https://aihot.news/daily/2026-12-11",
-      "lead": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。",
-      "links": [
-        {
-          "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
-          "url": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet"
-        },
-        {
-          "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
-          "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6"
-        },
-        {
-          "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
-          "url": "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn"
-        },
-        {
-          "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
-          "url": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk"
         }
       ]
     }
