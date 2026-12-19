@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "date": "2026-12-19",
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "url": "https://aihot.news/daily/2026-12-19",
+      "lead": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+      "links": [
+        {
+          "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+          "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr"
+        },
+        {
+          "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+          "url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy"
+        },
+        {
+          "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+          "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r"
+        },
+        {
+          "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+          "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
@@ -135,30 +159,6 @@
         {
           "title": "PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露",
           "url": "https://aihot.news/items/f3sc75a437naq0c3l7o6bdwh2"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
-      "url": "https://aihot.news/daily/2026-12-12",
-      "lead": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。",
-      "links": [
-        {
-          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
-          "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d"
-        },
-        {
-          "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
-          "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h"
-        },
-        {
-          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
-          "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph"
-        },
-        {
-          "title": "Artificial Analysis 评测 GPT-6.3 Astra：智能指数仅次于 Claude Fable 5.2，单任务成本约低 4 倍",
-          "url": "https://aihot.news/items/q2vsuwygfjp2wdqzqwnnd6iwj"
         }
       ]
     }
