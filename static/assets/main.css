@@ -3847,12 +3847,7 @@ html[data-pour="on"]::view-transition-new(root) {
 
 
 /* ==========================================================================
-   第三轮反馈（2026-12-21）：侧边 MENU 与侧边栏按钮也跟季节色
+   第四轮反馈（2026-12-21）：侧边按钮只在「选中」时跟季节色（其余恢复原样）
+   —— 只保留侧边 MENU 字样随季节；侧边栏默认按钮/分类标签不改色
    ========================================================================== */
 .mobile-menu-head > span { color: var(--accent); }
-.side-panel h2 { color: var(--accent); }
-.side-panel h2 .panel-icon { color: var(--accent); }
-.in-site-link { border-color: rgba(var(--accent-rgb), .45); color: var(--accent); }
-.in-site-link .in-site-link-icon { color: var(--accent); }
-.taxonomy-list a { border-color: rgba(var(--accent-rgb), .4); color: var(--accent); }
-.taxonomy-list a .taxonomy-count { color: var(--accent); }
