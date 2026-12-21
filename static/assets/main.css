@@ -3831,7 +3831,7 @@ html[data-pour="on"]::view-transition-new(root) {
 /* ==========================================================================
    四季感增强（2026-12-21 第二轮反馈）：首栏 + 按钮的强调色跟着 --accent 走
    ========================================================================== */
-.mobile-header { border-bottom-color: var(--accent); background-image: linear-gradient(90deg, rgba(var(--accent-rgb), .18), rgba(var(--accent-rgb), .04) 45%, transparent 70%); }
+.mobile-header { border-bottom-color: var(--rule-light); background-image: linear-gradient(90deg, rgba(var(--accent-rgb), .18), rgba(var(--accent-rgb), .04) 45%, transparent 70%); }
 .mobile-brand-copy strong { color: var(--accent); }
 .mobile-brand .avatar { border-color: var(--accent); }
 .mobile-header-actions .site-nav-link,
@@ -3844,3 +3844,15 @@ html[data-pour="on"]::view-transition-new(root) {
 .mobile-menu-close:hover { color: var(--bg); background: var(--accent); border-color: var(--accent); }
 .in-site-link.is-active { border-color: var(--accent); background: rgba(var(--accent-rgb), .14); }
 .in-site-link:hover { border-color: var(--accent); background: rgba(var(--accent-rgb), .08); }
+
+
+/* ==========================================================================
+   第三轮反馈（2026-12-21）：侧边 MENU 与侧边栏按钮也跟季节色
+   ========================================================================== */
+.mobile-menu-head > span { color: var(--accent); }
+.side-panel h2 { color: var(--accent); }
+.side-panel h2 .panel-icon { color: var(--accent); }
+.in-site-link { border-color: rgba(var(--accent-rgb), .45); color: var(--accent); }
+.in-site-link .in-site-link-icon { color: var(--accent); }
+.taxonomy-list a { border-color: rgba(var(--accent-rgb), .4); color: var(--accent); }
+.taxonomy-list a .taxonomy-count { color: var(--accent); }
