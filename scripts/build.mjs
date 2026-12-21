@@ -1002,6 +1002,22 @@ function headHtml(title, { bodyData = '', extraHead = '', pageType = '', pagePat
       root.setAttribute('data-theme', pref === 'auto' ? (light ? 'light' : 'dark') : pref);
     })();
   </script>
+  <!-- 季节：首帧前按北京时间月份写 data-season（3-5 春 / 6-8 夏 / 9-11 秋 / 12-2 冬）；?season=spring|summer|autumn|winter 可强制预览 -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var s = '';
+      try { s = new URLSearchParams(location.search).get('season') || ''; } catch (e) {}
+      if (['spring', 'summer', 'autumn', 'winter'].indexOf(s) < 0) s = '';
+      if (!s) {
+        var m = 0;
+        try { m = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Shanghai', month: 'numeric' }).format(new Date())); } catch (e) {}
+        if (!m) m = new Date().getMonth() + 1;
+        s = m >= 3 && m <= 5 ? 'spring' : m >= 6 && m <= 8 ? 'summer' : m >= 9 && m <= 11 ? 'autumn' : 'winter';
+      }
+      root.setAttribute('data-season', s);
+    })();
+  </script>
   <meta name="keywords" content="${keywords}">
   ${remoteAssets}
   <link rel="stylesheet" href="${withBase(`/assets/main.css?v=${hashAssetFile('assets/main.css')}`)}">
@@ -1228,6 +1244,8 @@ function shellEnd(extraScripts = '', includeSearch = true, extraSide = '') {
 </div>
 
 ${extraScripts}
+<script defer src="${withBase(`/assets/js/lunar.js?v=${hashAssetFile('assets/js/lunar.js')}`)}"></script>
+<script defer src="${withBase(`/assets/js/festival.js?v=${hashAssetFile('assets/js/festival.js')}`)}"></script>
 <script type="module" src="${withBase(`/assets/js/layout.js?v=${hashAssetFile('assets/js/layout.js')}`)}"></script>
 </body>
 </html>`;
@@ -2532,6 +2550,41 @@ function buildRedirectPage(from, to) {
 }
 
 // Portal 管理页：与 about/archives 相同的博客框架（头部/侧边栏/页脚），主内容区挂载管理界面
+
+const SF_DEMO_CSS = "<style>\n.sf-demo { max-width: 960px; }\n.sf-lead { color: var(--text-2); margin: 0 0 18px; line-height: 1.7; }\n.sf-h2 { margin: 26px 0 12px; font-size: 20px; }\n.sf-hint { font-weight: normal; font-size: 13px; color: var(--text-3); margin-left: 8px; }\n.sf-seasons { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }\n.sf-season { text-align: left; border: 1px solid var(--rule); background: var(--surface); color: var(--text); border-radius: 12px; padding: 12px; cursor: pointer; }\n.sf-season:hover { border-color: var(--accent); }\n.sf-season.is-current { border-color: var(--accent); outline: 1px solid var(--accent); }\n.sf-season .sf-sw { display: block; height: 34px; border-radius: 8px; margin-bottom: 8px; }\n.sf-season strong { display: block; font-size: 15px; }\n.sf-season small { display: block; color: var(--text-3); font-size: 12px; margin-top: 3px; line-height: 1.4; }\n.sf-note { color: var(--text-3); font-size: 13px; line-height: 1.7; margin: 8px 0 0; }\n.sf-linkbtn { border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); color: var(--text-2); cursor: pointer; padding: 2px 10px; font-size: 12px; }\n.sf-linkbtn:hover { border-color: var(--accent); color: var(--accent); }\n.sf-filter { margin: 10px 0 8px; font-size: 13px; color: var(--text-2); }\n.sf-filter select { border: 1px solid var(--rule); background: var(--surface); color: var(--text); border-radius: 6px; padding: 3px 6px; }\n.sf-tablewrap { overflow-x: auto; }\n.sf-ftable { width: 100%; border-collapse: collapse; font-size: 12px; }\n.sf-ftable th, .sf-ftable td { border-bottom: 1px solid var(--rule-light); padding: 6px 7px; text-align: left; vertical-align: top; }\n.sf-ftable th { color: var(--text-2); font-weight: 600; white-space: nowrap; }\n.sf-ftable .sf-msg { color: var(--text-3); font-size: 11px; white-space: pre-line; max-width: 260px; }\n.sf-ftable .sf-num { color: var(--text-3); width: 24px; }\n.sf-type { border: 1px solid var(--rule); border-radius: 999px; padding: 1px 6px; font-size: 11px; white-space: nowrap; }\n.sf-preview { white-space: nowrap; border: 1px solid var(--accent); border-radius: 999px; background: transparent; color: var(--accent); cursor: pointer; padding: 2px 10px; font-size: 12px; }\n.sf-preview:hover { background: var(--accent); color: var(--bg); }\n@media (max-width: 640px) { .sf-seasons { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sf-ftable .sf-msg { display: none; } }\n</style>";
+
+function buildSeasonFestivalPage() {
+  const html = headHtml('四季 & 节日预览 - ' + site.name, {
+    pagePath: '/season-festival-preview/',
+    pageDescription: '本地预览页：四季换色与节日提醒卡片。',
+    extraHead: '<meta name="robots" content="noindex">' + SF_DEMO_CSS,
+  }) + shellStart() + `
+<h1 class="archive-title">四季 &amp; 节日预览</h1>
+<div class="sf-demo">
+  <p class="sf-lead">本地预览页（noindex）。点上面的季节按钮，整页 CSS 变量会立刻换色；点节日的「预览」，左上角弹通知卡，带烟花的节日还会放烟花。</p>
+  <h2 class="sf-h2">一、四季换色 <span class="sf-hint">当前：<b id="sf-season-now">…</b></span></h2>
+  <div class="sf-seasons" id="sf-seasons">
+    <button type="button" class="sf-season" data-season-btn="spring"><span class="sf-sw" style="background:#79b36a"></span><strong>春 · 新芽</strong><small>3-5 月 · 暗 #79b36a / 亮 #3f7a4a</small></button>
+    <button type="button" class="sf-season" data-season-btn="summer"><span class="sf-sw" style="background:#58a6d8"></span><strong>夏 · 海风</strong><small>6-8 月 · 暗 #58a6d8 / 亮 #2a6c8e</small></button>
+    <button type="button" class="sf-season" data-season-btn="autumn"><span class="sf-sw" style="background:#e07850"></span><strong>秋 · 暖枫</strong><small>9-11 月 · 暗 #e07850 / 亮 #b04e2d</small></button>
+    <button type="button" class="sf-season" data-season-btn="winter"><span class="sf-sw" style="background:#8db4d6"></span><strong>冬 · 雾凇</strong><small>12-2 月 · 暗 #8db4d6 / 亮 #3f6d8f</small></button>
+  </div>
+  <p class="sf-note">也可以直接在 URL 加 <code>?season=spring</code>（或 summer / autumn / winter）固定；去掉就一直按北京月份自动（3-5 春、6-8 夏、9-11 秋、12-2 冬）。<button type="button" class="sf-linkbtn" id="sf-season-auto">回到自动</button></p>
+
+  <h2 class="sf-h2">二、节日一览 <span class="sf-hint">共 <b id="sf-count">—</b> 条，其中 <b id="sf-fw-count">—</b> 条带全屏烟花 · 今天 <b id="sf-today">—</b></span></h2>
+  <p class="sf-note">点「预览」= 左上角通知卡（10 秒自动消失）+（有烟花的）全屏烟花（暗色主题下更明显）；平时不用点，节日当天打开任意页面会自动弹。</p>
+  <div class="sf-filter"><label>筛选：<select id="sf-filter"><option value="all">全部</option><option value="firework">只看有烟花</option><option value="none">只看无烟花</option></select></label></div>
+  <div class="sf-tablewrap">
+  <table class="sf-ftable" id="sf-ftable">
+    <thead><tr><th>#</th><th>节日</th><th>日期</th><th>类型</th><th>烟花</th><th>预览</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  </div>
+</div>
+` + shellEnd("<script>\n(function () {\n  var META = { spring: ['春 · 新芽', '3-5 月'], summer: ['夏 · 海风', '6-8 月'], autumn: ['秋 · 暖枫', '9-11 月'], winter: ['冬 · 雾凇', '12-2 月'] };\n  function esc(x) { return String(x == null ? '' : x).replace(/[&<>\"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[c]; }); }\n  function syncSeason() {\n    var s = document.documentElement.getAttribute('data-season') || '';\n    var el = document.getElementById('sf-season-now');\n    if (el) el.textContent = (META[s] ? META[s][0] + '（' + META[s][1] + '）' : s) + (new URLSearchParams(location.search).get('season') ? ' · 手动' : ' · 按月份自动');\n    var btns = document.querySelectorAll('[data-season-btn]');\n    for (var i = 0; i < btns.length; i++) btns[i].classList.toggle('is-current', btns[i].getAttribute('data-season-btn') === s);\n  }\n  function init() {\n    var btns = document.querySelectorAll('[data-season-btn]');\n    for (var i = 0; i < btns.length; i++) btns[i].addEventListener('click', function () {\n      var id = this.getAttribute('data-season-btn');\n      document.documentElement.setAttribute('data-season', id);\n      try { var u = new URL(location.href); u.searchParams.set('season', id); history.replaceState(null, '', u); } catch (e) {}\n      syncSeason();\n    });\n    var auto = document.getElementById('sf-season-auto');\n    if (auto) auto.addEventListener('click', function () { try { var u = new URL(location.href); u.searchParams.delete('season'); location.href = u.toString(); } catch (e) {} });\n    syncSeason();\n\n    var hf = window.haelcyFestival;\n    var list = (hf && hf.list) || [];\n    var tb = document.querySelector('#sf-ftable tbody');\n    var count = document.getElementById('sf-count');\n    var fwcount = document.getElementById('sf-fw-count');\n    var todayEl = document.getElementById('sf-today');\n    if (count) count.textContent = String(list.length);\n    if (fwcount) fwcount.textContent = String(list.filter(function (f) { return f.celebrate; }).length);\n    if (todayEl) { var t = hf && hf.today ? hf.today() : null; todayEl.textContent = t ? (t.y + '-' + (t.m < 10 ? '0' : '') + t.m + '-' + (t.d < 10 ? '0' : '') + t.d) : ''; }\n    if (!tb || !hf) return;\n    list.forEach(function (f, i) {\n      var tr = document.createElement('tr');\n      tr.innerHTML = '<td class=\"sf-num\">' + (i + 1) + '</td>' +\n        '<td><strong>' + esc(f.title) + '</strong><div class=\"sf-msg\">' + esc(f.message || '').replace(/\\n/g, ' ') + '</div></td>' +\n        '<td>' + esc(hf.describe(f)) + '</td>' +\n        '<td><span class=\"sf-type\">' + esc(f.type || 'success') + '</span></td>' +\n        '<td>' + (f.celebrate ? '🎆' : '—') + '</td>' +\n        '<td><button type=\"button\" class=\"sf-preview\">预览</button></td>';\n      tr.querySelector('.sf-preview').addEventListener('click', function () { hf.preview(f.id); });\n      tr.dataset.celebrate = f.celebrate ? '1' : '0';\n      tb.appendChild(tr);\n    });\n    var sel = document.getElementById('sf-filter');\n    if (sel) sel.addEventListener('change', function () {\n      var v = sel.value;\n      var rows = tb.querySelectorAll('tr');\n      for (var k = 0; k < rows.length; k++) rows[k].style.display = (v === 'all' || (v === 'firework') === (rows[k].dataset.celebrate === '1')) ? '' : 'none';\n    });\n  }\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();\n})();\n</script>");
+  return html;
+}
+
 function buildPortalPage() {
   // Portal 页被内容自动刷新排除（防止丢草稿），因此它的 css/js 必须带内容哈希指纹，
   // 否则部署后首次打开会命中 SW stale-while-revalidate 的旧缓存，一直跑旧代码。
@@ -2702,6 +2755,7 @@ writePage('fcircle/index.html', buildFcirclePage());
 
 // 其他
 writePage('404.html', build404());
+writePage('season-festival-preview/index.html', buildSeasonFestivalPage());
 writePage('portal.html', buildPortalPage());
 writePage(`${EXSEARCH_HASH}.json`, buildSearchIndex());
 writePage('version.json', JSON.stringify({ v: BUILD_VERSION }));
