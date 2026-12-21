@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+      "url": "https://aihot.news/daily/2026-12-21",
+      "lead": "OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。该问题是自 20 世纪 60 年代初悬置至今、奖金 100 万美元的千禧年大奖难题，证明全文可通过论文链接查阅。",
+      "links": [
+        {
+          "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+          "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv"
+        },
+        {
+          "title": "OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移",
+          "url": "https://aihot.news/items/r28l9poux48rl4snexndjd5ij"
+        },
+        {
+          "title": "OpenAI 承认 GPT-6.3 Astra 更容易在本应停手时继续行动",
+          "url": "https://aihot.news/items/xt7hp967zxcbqvxz03nny1q0b"
+        },
+        {
+          "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+          "url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
@@ -139,22 +163,6 @@
         {
           "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
           "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-      "url": "https://aihot.news/daily/2026-12-14",
-      "lead": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
-      "links": [
-        {
-          "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
-          "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
-        },
-        {
-          "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-          "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
         }
       ]
     }

@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "我的交易系统 v9B",
+      "url": "https://www.bmpi.dev/self/my-trading-system-v9b/"
+    },
     {
       "date": "2026-12-20",
       "title": "2026｜在路上，不再年轻，偶尔也会热泪盈眶",
@@ -31,11 +36,6 @@
       "date": "2026-12-15",
       "title": "奥克西塔尼漫游记",
       "url": "https://www.xianrenlife.com/2026/12/blog-post.html"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "坐牢难，但出狱其实更难:如果你犯罪了，你会面临什么样的人生",
-      "url": "https://chiyu.it/posts/2026/1212"
     }
   ]
 }
