@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "date": "2026-12-22",
+      "title": "劝是劝不住，如何解决老年人在城里做酵素、泡菜问题",
+      "url": "https://lawtee.com/article/elderly-fermentation-safety/"
+    },
     {
       "date": "2026-12-21",
       "title": "我的交易系统 v9B",
@@ -31,11 +36,6 @@
       "date": "2026-12-16",
       "title": "地震",
       "url": "https://bsay.de/life/earthquake-countdown.html"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "奥克西塔尼漫游记",
-      "url": "https://www.xianrenlife.com/2026/12/blog-post.html"
     }
   ]
 }

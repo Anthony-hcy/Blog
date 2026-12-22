@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "date": "2026-12-22",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "url": "https://aihot.news/daily/2026-12-22",
+      "lead": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+      "links": [
+        {
+          "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+          "url": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d"
+        },
+        {
+          "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+          "url": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka"
+        },
+        {
+          "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
+          "url": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y"
+        },
+        {
+          "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
+          "url": "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
@@ -139,30 +163,6 @@
         {
           "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
           "url": "https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
-      "url": "https://aihot.news/daily/2026-12-15",
-      "lead": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
-      "links": [
-        {
-          "title": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用",
-          "url": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj"
-        },
-        {
-          "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
-          "url": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6"
-        },
-        {
-          "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
-          "url": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo"
-        },
-        {
-          "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
-          "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb"
         }
       ]
     }
