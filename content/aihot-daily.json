@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-23",
+      "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
+      "url": "https://aihot.news/daily/2026-12-23",
+      "lead": "Moonshot AI 发布 Kimi K3.2 Flash，定位更快、更便宜的日常模型，支持 1M 上下文窗口和图像、视频输入，今日起在 Kimi.com、Kimi Work、Kimi Code 和 Kimi app 上线，API 和权重将在未来几周开放。",
+      "links": [
+        {
+          "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
+          "url": "https://aihot.news/items/r7esqa8l2ajp38b7t1g75e2os"
+        },
+        {
+          "title": "Cognition 实测 Claude Opus 5.6 以 57.6% 居 FrontierCode 2.0 编码榜首",
+          "url": "https://aihot.news/items/zfzwxfa91mgzw3tn66ojfjojc"
+        },
+        {
+          "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
+          "url": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815"
+        },
+        {
+          "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+          "url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
@@ -139,30 +163,6 @@
         {
           "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
           "url": "https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
-      "url": "https://aihot.news/daily/2026-12-16",
-      "lead": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。",
-      "links": [
-        {
-          "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
-          "url": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd"
-        },
-        {
-          "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
-          "url": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9"
-        },
-        {
-          "title": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型",
-          "url": "https://aihot.news/items/xaqp50jp6faxjsypexkf1kgu5"
-        },
-        {
-          "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
-          "url": "https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1"
         }
       ]
     }
