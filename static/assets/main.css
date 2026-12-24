@@ -1089,6 +1089,128 @@ figure.pswp-item figcaption {
 .memo-page .memo-meta .memo-meta-spacer { flex: 1; }
 .memo-page .memo-source { letter-spacing: 0.5px; }
 
+/* --- 书影卡片墙（bookwall 代码块，复刻 Eyu.at 年度回顾「书籍 / 影剧」） ---
+   构建端把 bookwall 块渲染成 <div class="bookwall">：
+   · 一行横向滚动的 flex 卡片，封面是 div 的 background-image（约 6.67em × 10em）
+   · 悬停时绝对定位的 figcaption 淡入显示评分；触屏没有 hover 时（@media hover:none）评分常显
+   · 封面加载失败 / 没有封面时，露出 background-color 底色兜底
+   · 亮暗主题的配色全部走现有 CSS 变量（--surface / --rule / --text-3 / --accent） */
+.article-body .bookwall,
+.memo-page .memo-content .bookwall,
+.entry-memo .memo-content .bookwall {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  border-radius: .5em;
+  margin: 1.25em 0;
+  padding: 0;
+}
+
+.article-body .bookwall .bookwall-scroll,
+.memo-page .memo-content .bookwall .bookwall-scroll,
+.entry-memo .memo-content .bookwall .bookwall-scroll {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding: .67em 0;
+  gap: 1em;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule) transparent;
+}
+.article-body .bookwall .bookwall-scroll::-webkit-scrollbar,
+.memo-page .memo-content .bookwall .bookwall-scroll::-webkit-scrollbar,
+.entry-memo .memo-content .bookwall .bookwall-scroll::-webkit-scrollbar { height: 8px; }
+.article-body .bookwall .bookwall-scroll::-webkit-scrollbar-thumb,
+.memo-page .memo-content .bookwall .bookwall-scroll::-webkit-scrollbar-thumb,
+.entry-memo .memo-content .bookwall .bookwall-scroll::-webkit-scrollbar-thumb {
+  background: var(--rule);
+  border-radius: 4px;
+}
+.article-body .bookwall .bookwall-scroll::-webkit-scrollbar-thumb:hover,
+.memo-page .memo-content .bookwall .bookwall-scroll::-webkit-scrollbar-thumb:hover,
+.entry-memo .memo-content .bookwall .bookwall-scroll::-webkit-scrollbar-thumb:hover { background: var(--text-3); }
+
+.article-body .bookwall .bookwall-item,
+.memo-page .memo-content .bookwall .bookwall-item,
+.entry-memo .memo-content .bookwall .bookwall-item {
+  display: grid;
+  flex: 0 0 auto;
+  width: 6.67em;
+  position: relative;
+}
+
+.article-body .bookwall .bookwall-cover,
+.memo-page .memo-content .bookwall .bookwall-cover,
+.entry-memo .memo-content .bookwall .bookwall-cover {
+  width: 6.67em;
+  height: 10em;
+  border-radius: .3em;
+  pointer-events: none;
+  background-color: var(--surface);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  box-shadow: inset 0 0 0 1px var(--rule-light);
+}
+
+.article-body .bookwall .bookwall-item figcaption,
+.memo-page .memo-content .bookwall .bookwall-item figcaption,
+.entry-memo .memo-content .bookwall .bookwall-item figcaption {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6.67em;
+  height: 10em;
+  background: rgba(0, 0, 0, .28);
+  color: rgba(255, 255, 255, .9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity .3s;
+  border: .1em dashed #bbb;
+  border-radius: .3em;
+  pointer-events: none;
+  font-size: 1em;
+  line-height: 1;
+  letter-spacing: .02em;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, .55);
+}
+.article-body .bookwall .bookwall-item:hover figcaption,
+.memo-page .memo-content .bookwall .bookwall-item:hover figcaption,
+.entry-memo .memo-content .bookwall .bookwall-item:hover figcaption { opacity: 1; }
+
+/* 触屏没有 hover：评分常显，读者一眼就能看到 */
+@media (hover: none) {
+  .article-body .bookwall .bookwall-item figcaption,
+  .memo-page .memo-content .bookwall .bookwall-item figcaption,
+  .entry-memo .memo-content .bookwall .bookwall-item figcaption { opacity: 1; }
+}
+
+.article-body .bookwall .bookwall-title,
+.memo-page .memo-content .bookwall .bookwall-title,
+.entry-memo .memo-content .bookwall .bookwall-title {
+  padding-top: .5em;
+  font-size: .85em;
+  line-height: 1.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.article-body .bookwall .bookwall-title a,
+.memo-page .memo-content .bookwall .bookwall-title a,
+.entry-memo .memo-content .bookwall .bookwall-title a {
+  text-decoration: none;
+  font-weight: bold;
+  color: inherit;
+  border-bottom: 0;
+}
+.article-body .bookwall .bookwall-title a:hover,
+.memo-page .memo-content .bookwall .bookwall-title a:hover,
+.entry-memo .memo-content .bookwall .bookwall-title a:hover { color: var(--accent); }
+
 /* ==========================================================================
    About Page
    ========================================================================== */

@@ -318,9 +318,109 @@ function convertCallouts(md, depth) {
   return out.join('\n');
 }
 
+// ---------- 书影卡片墙：bookwall 代码块 ----------
+// 语法（content/posts/*.md 正文里单独一段 fenced code block，围栏语言写 bookwall）：
+//   <书名> | <NeoDB 链接> | <封面 URL> | <评分>
+// 每行 4 列（半角 | 与全角 ｜ 都认，可用 \｜ 转义字面竖线）：评分可省略，空行忽略。
+// 复刻 Eyu.at 年度回顾「书籍 / 影剧」的卡片墙：横向滚动 + 悬停淡入评分。
+// 安全：文字一律 escapeHtml；链接 / 封面 URL 只接受 http(s)，其它协议不输出 href / style。
+const BOOKWALL_TOKEN_L = '\uE240';
+const BOOKWALL_TOKEN_R = '\uE241';
+
+function isHttpUrl(value) {
+  try {
+    const u = new URL(String(value));
+    return u.protocol === 'http:' || u.protocol === 'https:';
+  } catch (_) {
+    return false;
+  }
+}
+
+// 写进 CSS url("…") 的值：先过 URL 解析，再百分号编码掉引号 / 括号 / 反斜杠 / 空白
+function bookwallCssUrl(value) {
+  const href = new URL(String(value)).href;
+  return encodeURI(href).replace(/["'()\\\s]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase().padStart(2, '0'));
+}
+
+function bookwallItemHtml(line) {
+  const cells = [];
+  let cur = '';
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '\\' && (line[i + 1] === '|' || line[i + 1] === '｜')) { cur += line[i + 1]; i++; continue; }
+    if (ch === '|' || ch === '｜') { cells.push(cur.trim()); cur = ''; continue; }
+    cur += ch;
+  }
+  cells.push(cur.trim());
+  const name = cells[0] || '';
+  if (!name) return '';
+  const link = cells[1] || '';
+  const cover = cells[2] || '';
+  const score = cells[3] || '';
+  const safeLink = isHttpUrl(link) ? link : '';
+  const safeCover = isHttpUrl(cover) ? cover : '';
+  const titleText = escapeHtml(name);
+  const anchor = safeLink
+    ? '<a href="' + escapeHtml(safeLink) + '" target="_blank" rel="noopener noreferrer" title="' + titleText + '">' + titleText + '</a>'
+    : '<span title="' + titleText + '">' + titleText + '</span>';
+  const coverStyle = safeCover ? ' style="background-image:url(&quot;' + escapeHtml(bookwallCssUrl(safeCover)) + '&quot;)"' : '';
+  const caption = score ? '<figcaption>' + escapeHtml(score) + '</figcaption>' : '';
+  return '<div class="bookwall-item"><div class="bookwall-cover"' + coverStyle + '></div>' + caption + '<div class="bookwall-title">' + anchor + '</div></div>';
+}
+
+function bookwallHtml(content) {
+  const items = content.replace(/\r/g, '').split('\n').map((l) => l.trim()).filter(Boolean).map(bookwallItemHtml).filter(Boolean);
+  if (!items.length) return '';
+  return '<div class="bookwall"><div class="bookwall-scroll">' + items.join('') + '</div></div>';
+}
+
+// 把 bookwall 围栏代码块换成占位符（marked 会包成 <p>占位符</p>），解析后整段换回卡片墙 HTML。
+// 其它代码块里的 bookwall 示例文字不转换（和 convertCallouts 一样跟踪围栏状态）。
+function extractBookwalls(md) {
+  if (!/bookwall/i.test(md)) return { md, blocks: [] };
+  const lines = md.split('\n');
+  const out = [];
+  const blocks = [];
+  let fence = null; // 其它代码块的围栏
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    const fm = /^ {0,3}(\x60{3,}|~{3,})(.*)$/.exec(line);
+    if (fence) {
+      if (fm && fm[1][0] === fence.ch && fm[1].length >= fence.len && !fm[2].trim()) fence = null;
+      out.push(line);
+      continue;
+    }
+    if (!fm) { out.push(line); continue; }
+    if (fm[2].trim().toLowerCase() !== 'bookwall') {
+      fence = { ch: fm[1][0], len: fm[1].length };
+      out.push(line);
+      continue;
+    }
+    let j = i + 1;
+    for (; j < lines.length; j++) {
+      const cm = /^ {0,3}(\x60{3,}|~{3,})[ \t]*$/.exec(lines[j]);
+      if (cm && cm[1][0] === fm[1][0] && cm[1].length >= fm[1].length) break;
+    }
+    const html = bookwallHtml(lines.slice(i + 1, j).join('\n'));
+    if (html) {
+      blocks.push(html);
+      out.push('');
+      out.push(BOOKWALL_TOKEN_L + (blocks.length - 1) + BOOKWALL_TOKEN_R);
+      out.push('');
+    } else {
+      // 空块 / 全是无效行：原样保留成普通代码块，不丢内容
+      for (let k = i; k <= Math.min(j, lines.length - 1); k++) out.push(lines[k]);
+    }
+    i = j;
+  }
+  return { md: out.join('\n'), blocks };
+}
+
 function renderMarkdown(md, depth = 0) {
+  // 书影卡片墙 bookwall 围栏先换成占位符（marked 解析完再换回卡片 HTML）
+  const bw = extractBookwalls(md);
   // 先把 Obsidian 的 > [!note] 折叠块换成 <details>，否则 marked 会输出字面量引用块
-  let source = depth < 4 ? convertCallouts(md, depth) : md;
+  let source = depth < 4 ? convertCallouts(bw.md, depth) : bw.md;
   // 「假空行」：只有空格 / Tab 的行，marked 不认作空行，会把作者用空行隔开的多条引用并成一个块
   // （`>甲` / 一个 Tab / `>乙` 会渲染成 <blockquote><p>甲</p><p>乙</p></blockquote>）。
   // 统一清成真空行，引用/段落才按作者写的空行分开；代码块里被清掉也只是空行，无副作用。
@@ -331,7 +431,12 @@ function renderMarkdown(md, depth = 0) {
   html = html.replace(/<p>\{\{\s*music\s+([^}]+?)\s*\}\}<\/p>/gi, (m, url) => musicCardHtml(url.trim()) || m);
   html = html.replace(/\{\{\s*music\s+([^}]+?)\s*\}\}/gi, (m, url) => musicCardHtml(url.trim()) || m);
   // 行内小字注释最后做（此时正文已是 HTML，代码块已被保护）
-  return resolveInlineMarks(html);
+  html = resolveInlineMarks(html);
+  // 把占位符整段换回卡片墙 HTML（连着 <p> 一起换，否则会留下一层非法嵌套）
+  if (bw.blocks.length) {
+    html = html.replace(new RegExp('<p>\\s*' + BOOKWALL_TOKEN_L + '(\\d+)' + BOOKWALL_TOKEN_R + '\\s*</p>', 'g'), (m, i) => bw.blocks[Number(i)] || m);
+  }
+  return html;
 }
 
 // ---------- 音乐卡片（{{music <链接>}} → 官方外链播放器 iframe + 跳转原平台） ----------
@@ -379,8 +484,12 @@ function cleanInlineMarkers(text) {
 ;
 }
 
+// 摘要 / 字数统计用：把 bookwall 代码块整段去掉（正文会渲染成卡片，不参与纯文字摘要）
+function stripBookwallBlocks(text) {
+  return String(text).replace(/^[ \t]{0,3}(?:\x60{3,}|~{3,})[ \t]*bookwall[^\n]*\n[\s\S]*?^[ \t]{0,3}(?:\x60{3,}|~{3,})[ \t]*$/gim, ' ');
+}
 function excerptFrom(text, len = 120) {
-  const plain = text
+  const plain = stripBookwallBlocks(text)
     // 摘要里的 ((补充说明)) 去掉一层括号、收掉两侧空格，和正文渲染后的样子一致
     .replace(/[ \t]*\(\(([^()\n]*?)\)\)[ \t]*/g, '($1)')
     .replace(/==(?=\S)([^=\n]*?\S)==/g, '$1')
@@ -398,7 +507,7 @@ function excerptFrom(text, len = 120) {
 // 和空白都不算字数，所以配图再多也不会把一条短说说误判成长文。
 const MEMO_FOLD_THRESHOLD = 150;
 function memoTextLength(md) {
-  const plain = String(md || '')
+  const plain = stripBookwallBlocks(md)
     .replace(/!\[\[[^\]]*?\]\]/g, '')                 // 双链图片 ![[图.webp]]
     .replace(/!\[[^\]]*?\]\([^)]*?\)/g, '')           // 标准图片 ![](图.webp)
     .replace(/\[([^\]]*?)\]\([^)]*?\)/g, '$1')        // 链接只算文字，URL 不算
