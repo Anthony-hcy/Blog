@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "那年时光浅（八）",
+      "url": "https://xinsenz.com/archives/3275.html"
+    },
     {
       "date": "2026-12-23",
       "title": "连夜骑摩托车去看雪，一场意外的冰雪之旅",
@@ -31,11 +36,6 @@
       "date": "2026-12-18",
       "title": "母亲",
       "url": "https://aqzx.com/blog_view.asp?id=71"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "程序员去摆摊：52天营业数据复盘",
-      "url": "https://www.youdiandongxi.com/article/stall-dataview.html"
     }
   ]
 }

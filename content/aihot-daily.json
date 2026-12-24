@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+      "url": "https://aihot.news/daily/2026-12-24",
+      "lead": "作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。",
+      "links": [
+        {
+          "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
+          "url": "https://aihot.news/items/hxbj8e55vff0f2q7icfaqk9yr"
+        },
+        {
+          "title": "https://x.com/arena/status/2135240297693266172",
+          "url": "https://aihot.news/items/yj9u3etywnn4jz1cmkhzoidum"
+        },
+        {
+          "title": "蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B",
+          "url": "https://aihot.news/items/qeo4xzr1jnr7j1drko0skwzzt"
+        },
+        {
+          "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+          "url": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
@@ -139,30 +163,6 @@
         {
           "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
           "url": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
-      "url": "https://aihot.news/daily/2026-12-17",
-      "lead": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
-      "links": [
-        {
-          "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
-          "url": "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3"
-        },
-        {
-          "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
-          "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n"
-        },
-        {
-          "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
-          "url": "https://aihot.news/items/lfc8mef83mg3h5azkg983pf1g"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
-          "url": "https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk"
         }
       ]
     }
