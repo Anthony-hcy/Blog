@@ -23,13 +23,21 @@
                  U+3030, U+303D, U+3297, U+3299, U+FE0F, U+1F000-1FAFF;
 }
 
+/* ===== 中文引号：U+201C/U+201D 与西文同码位，要先用宋体（全角）字形，别让 Times New Roman 抢走 ===== */
+@font-face {
+  font-family: 'Haelcy Chinese Quote';
+  src: local('SimSun'), local('宋体'), local('NSimSun'), local('Songti SC'), local('STSong'), local('Noto Serif CJK SC'), local('Source Han Serif SC'), local('Source Han Serif CN');
+  unicode-range: U+201C-201D;
+  font-display: swap;
+}
+
 /* ===== 全站字体：emoji 分层在前，霞鹜文楷（屏幕版，切片 webfont，由 build.mjs 头部引入）在后 ===== */
 /* CDN 未加载成功时自动回退到系统字体，页面不会坏 */
 :root {
   --emoji: 'Haelcy Emoji Native Flag', 'Haelcy Emoji Web Flag', 'Haelcy Emoji Native';
-  /* 全站唯一字体栈：emoji 分层 → 英文/数字 Times New Roman → 中文霞鹜文楷。
+  /* 全站唯一字体栈：emoji 分层 → 中文引号宋体 → 英文/数字 Times New Roman → 中文霞鹜文楷。
      其余 --serif / --sans / --mono 全部指向它，字号、颜色、字重才是差异来源。 */
-  --font-main: var(--emoji), 'Times New Roman', 'LXGW WenKai Screen', 'Chiron GoRound TC', system-ui, serif, sans-serif;
+  --font-main: var(--emoji), 'Haelcy Chinese Quote', 'Times New Roman', 'LXGW WenKai Screen', 'Chiron GoRound TC', system-ui, serif, sans-serif;
   --serif: var(--font-main);
   --sans: var(--font-main);
   --mono: var(--font-main);

@@ -102,8 +102,9 @@
   --memo-square-cap: 320px;
   --max-w: 620px;
   /* 全站字体唯一入口：中文霞鹜文楷，英文与数字 Times New Roman。
+     中文弯引号 U+201C/U+201D 由 custom.css 的 'Haelcy Chinese Quote' 先接管（宋体字形）。
      其余字体变量都只是别名，任何地方都不再单独指定字体家族。 */
-  --font-main: 'Times New Roman', 'LXGW WenKai Screen', 'Chiron GoRound TC', system-ui, serif, sans-serif;
+  --font-main: 'Haelcy Chinese Quote', 'Times New Roman', 'LXGW WenKai Screen', 'Chiron GoRound TC', system-ui, serif, sans-serif;
   --serif: var(--font-main);
   --sans: var(--font-main);
   --mono: var(--font-main);
