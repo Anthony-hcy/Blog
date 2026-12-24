@@ -1111,7 +1111,7 @@ function sideInSite() {
       <a class="in-site-link js-route-nav-link" data-nav-kind="index" href="${withBase('/')}" target="_self" data-home-link><i class="fa-solid fa-house in-site-link-icon" aria-hidden="true"></i><span>Home</span></a>
       <a class="in-site-link js-route-nav-link" data-nav-kind="archives" href="${withBase(`/archives/`)}" target="_self"><i class="fa-solid fa-box-archive in-site-link-icon" aria-hidden="true"></i><span>Archives</span></a>
       <a class="in-site-link js-route-nav-link" data-nav-kind="about" href="${withBase(`/about/`)}" target="_self"><i class="fa-solid fa-circle-info in-site-link-icon" aria-hidden="true"></i><span>About</span></a>
-      <a class="in-site-link js-route-nav-link" data-nav-kind="fcircle" href="${withBase(`/fcircle/`)}" target="_self"><svg class="in-site-link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8"><circle cx="15.1" cy="8.9" r="6.1"/><circle cx="8.9" cy="15.1" r="6.1"/></svg><span>FCIRCLE</span></a>
+      <a class="in-site-link js-route-nav-link js-fcircle-nav-link" data-nav-kind="fcircle" href="${withBase(`/fcircle/`)}" target="_self" aria-hidden="true" style="display:none"><svg class="in-site-link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8"><circle cx="15.1" cy="8.9" r="6.1"/><circle cx="8.9" cy="15.1" r="6.1"/></svg><span>FCIRCLE</span></a>
       <a href="${withBase(`/portal.html`)}" target="_self" class="in-site-link js-route-nav-link js-portal-nav-link" data-nav-kind="portal" aria-hidden="true" style="display:none"><i class="fa-solid fa-pen-to-square in-site-link-icon" aria-hidden="true"></i><span>Portal</span></a>
     </nav>
   </section>`;
@@ -2362,6 +2362,7 @@ function buildFcirclePage() {
     .fcircle-errors a { color: var(--text-2); text-decoration: underline; text-underline-offset: 2px; }
     .fcircle-errors a:hover { color: var(--accent); }
     .fcircle-empty { color: var(--meta); padding: 40px 0; text-align: center; }
+    .fcircle-empty a { color: var(--accent); }
     .fcircle-block { margin-bottom: 30px; }
     .fcircle-block-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
     .fcircle-block-avatar {

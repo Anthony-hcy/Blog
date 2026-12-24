@@ -50,6 +50,18 @@
   var statsEl = document.getElementById('fcircle-stats');
   if (!rootEl) return;
 
+  // 朋友圈与 Portal 共用同一个登录态：localStorage 有 portal_auth_token 才加载数据
+  var portalAuthed = false;
+  try {
+    portalAuthed = !!(window.localStorage && localStorage.getItem('portal_auth_token'));
+  } catch (_) {
+    portalAuthed = false;
+  }
+  if (!portalAuthed) {
+    rootEl.innerHTML = '<div class="fcircle-empty">请先到 <a href="' + esc(pathBase() + 'portal.html') + '">Portal</a> 登录后查看朋友圈。</div>';
+    return;
+  }
+
   // 失联提示框：展示每次定时获取未成功的友链（数据由 workflow 的 extract_errors.py 生成）
   var errorsEl = document.getElementById('fcircle-errors');
   if (errorsEl) {

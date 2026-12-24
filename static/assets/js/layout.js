@@ -3,8 +3,9 @@ import {
   readStorage,
 } from './shared/site-core.js';
 
+// Portal 与 Fcircle 的侧边栏入口共用同一个登录态（localStorage 的 portal_auth_token）
 function initPortalNavVisibility() {
-  const portalLinks = Array.from(document.querySelectorAll('.js-portal-nav-link'));
+  const portalLinks = Array.from(document.querySelectorAll('.js-portal-nav-link, .js-fcircle-nav-link'));
   if (!portalLinks.length) return;
 
   function setPortalLinksVisible(visible) {

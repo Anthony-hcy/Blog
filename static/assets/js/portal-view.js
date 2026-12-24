@@ -1254,7 +1254,7 @@
   }
 
   function syncSidebarPortalLink(visible) {
-    document.querySelectorAll('.js-portal-nav-link').forEach(function (link) {
+    document.querySelectorAll('.js-portal-nav-link, .js-fcircle-nav-link').forEach(function (link) {
       link.style.display = visible ? '' : 'none';
       link.setAttribute('aria-hidden', visible ? 'false' : 'true');
     });
