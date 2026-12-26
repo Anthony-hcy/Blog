@@ -1,7 +1,51 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "date": "2026-12-26",
+      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+      "url": "https://aihot.news/daily/2026-12-26",
+      "lead": "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。",
+      "links": [
+        {
+          "title": "阿里快乐虾米2.0发布：AI音乐从抽卡走向精编",
+          "url": "https://aihot.news/items/avdc2v906o51vhvtgdhd6al8i"
+        },
+        {
+          "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+          "url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr"
+        },
+        {
+          "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+          "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+      "url": "https://aihot.news/daily/2026-12-25",
+      "lead": "腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。",
+      "links": [
+        {
+          "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+          "url": "https://aihot.news/items/wzusuwd43ezotysz17kgi1trm"
+        },
+        {
+          "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+          "url": "https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0"
+        },
+        {
+          "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+          "url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4"
+        },
+        {
+          "title": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness",
+          "url": "https://aihot.news/items/ns1p8pxhj6f3460xpynl27285"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
@@ -115,54 +159,6 @@
         {
           "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
           "url": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-      "url": "https://aihot.news/daily/2026-12-19",
-      "lead": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
-      "links": [
-        {
-          "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-          "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr"
-        },
-        {
-          "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
-          "url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy"
-        },
-        {
-          "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
-          "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r"
-        },
-        {
-          "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
-          "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-      "url": "https://aihot.news/daily/2026-12-18",
-      "lead": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。",
-      "links": [
-        {
-          "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
-          "url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562"
-        },
-        {
-          "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
-          "url": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c"
-        },
-        {
-          "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
-          "url": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1"
-        },
-        {
-          "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
-          "url": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms"
         }
       ]
     }
