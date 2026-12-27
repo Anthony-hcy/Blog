@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-27",
+      "title": "2026 年度总结",
+      "url": "https://battlele.com/2026-review/"
+    },
     {
       "date": "2026-12-26",
       "title": "遥远的海色",
@@ -31,11 +36,6 @@
       "date": "2026-12-21",
       "title": "我的交易系统 v9B",
       "url": "https://www.bmpi.dev/self/my-trading-system-v9b/"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "2026｜在路上，不再年轻，偶尔也会热泪盈眶",
-      "url": "https://blog.grtsinry43.com/posts/2026-summary"
     }
   ]
 }
