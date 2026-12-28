@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "date": "2026-12-28",
+      "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+      "url": "https://aihot.news/daily/2026-12-28",
+      "lead": "OpenAI 于 12 月 25 日在官方 GitHub 数学仓库上传多篇预印本，宣称证明了强 BSD 猜想以及数域上阿贝尔簇版本的 BSD 猜想，附 Lean 形式化证明文件。",
+      "links": [
+        {
+          "title": "Google DeepMind 为 Gemini 上线密码分析防护",
+          "url": "https://aihot.news/items/ik7fiy5fvsmmbswgnp4yo40tn"
+        },
+        {
+          "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+          "url": "https://aihot.news/items/lmcb6x48m8lrai4qgt41srvh8"
+        },
+        {
+          "title": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+          "url": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q"
+        },
+        {
+          "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+          "url": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
@@ -131,30 +155,6 @@
         {
           "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
           "url": "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
-      "url": "https://aihot.news/daily/2026-12-21",
-      "lead": "OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。该问题是自 20 世纪 60 年代初悬置至今、奖金 100 万美元的千禧年大奖难题，证明全文可通过论文链接查阅。",
-      "links": [
-        {
-          "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
-          "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv"
-        },
-        {
-          "title": "OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移",
-          "url": "https://aihot.news/items/r28l9poux48rl4snexndjd5ij"
-        },
-        {
-          "title": "OpenAI 承认 GPT-6.3 Astra 更容易在本应停手时继续行动",
-          "url": "https://aihot.news/items/xt7hp967zxcbqvxz03nny1q0b"
-        },
-        {
-          "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
-          "url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w"
         }
       ]
     }
