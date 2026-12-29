@@ -1127,14 +1127,6 @@ function headHtml(title, { bodyData = '', extraHead = '', pageType = '', pagePat
       root.setAttribute('data-season', s);
     })();
   </script>
-  <!-- 全屏预览：?frame=off 时首帧前写 data-frame="off"，用来对比「去掉应用框 + 背景图铺满全屏」效果 -->
-  <script>
-    (function () {
-      var f = '';
-      try { f = new URLSearchParams(location.search).get('frame') || ''; } catch (e) {}
-      if (f === 'off' || f === 'full') document.documentElement.setAttribute('data-frame', 'off');
-    })();
-  </script>
   <meta name="keywords" content="${keywords}">
   ${remoteAssets}
   <link rel="stylesheet" href="${withBase(`/assets/main.css?v=${hashAssetFile('assets/main.css')}`)}">
