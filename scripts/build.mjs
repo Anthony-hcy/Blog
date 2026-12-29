@@ -1176,6 +1176,7 @@ function headHtml(title, { bodyData = '', extraHead = '', pageType = '', pagePat
 function shellStart() {
   return `
 <a class="skip-link" href="#main-content">跳到正文</a>
+<div id="page-progress" aria-hidden="true"><span></span></div>
 <div class="app-shell js-app-shell">
   <div class="app-layout">
     <section class="app-main-column">

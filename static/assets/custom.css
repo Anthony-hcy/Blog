@@ -208,3 +208,196 @@ figure.pswp-item.live-photo {
 
 /* ===== About Me 点赞按钮：正文下方居中（复用 .article-like-row 布局） ===== */
 .about-like-row { justify-content: center; }
+
+
+/* ==========================================================================
+   玻璃质感升级（2026-12-29，参考 nalanyinyun.work 的玻璃配方）
+   - 只改外观：顶栏胶囊、搜索/菜单/回顶浮层、顶部 3px 进度条、跨页过渡
+   - 布局、字体、四季主色、搜索、节日效果一律不动
+   ========================================================================== */
+:root {
+  /* 暗色（默认）：带一点表面色的深色半透明，不用纯黑 */
+  --glass-bg: rgba(28, 26, 23, 0.58);
+  --glass-bg-strong: rgba(28, 26, 23, 0.9);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  --glass-panel-bg: rgba(34, 32, 25, 0.86);
+  --glass-panel-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+:root[data-theme="light"] {
+  /* 亮色：浅底上白边看不见，改成白底 + 深色细边 */
+  --glass-bg: rgba(255, 255,255, 0.66);
+  --glass-bg-strong: rgba(255, 255, 255, 0.92);
+  --glass-border: rgba(0, 0, 0, 0.07);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --glass-panel-bg: rgba(255, 255, 255, 0.88);
+  --glass-panel-shadow: 0 18px 48px rgba(0, 0, 0, 0.1);
+}
+
+/* 顶栏：主栏顶部的悬浮玻璃胶囊（保留头像、站名、三个图标与侧栏导航） */
+:root .app-main-column > .mobile-header {
+  height: 56px;
+  margin: 10px 12px 0;
+  padding: 7px 10px 7px 14px;
+  border: 1px solid var(--glass-border);
+  border-radius: 9999px;
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(12px) saturate(1.5);
+  backdrop-filter: blur(12px) saturate(1.5);
+  box-shadow: var(--glass-shadow);
+  transition: background-color .2s cubic-bezier(.4, 0, .2, 1),
+              border-color .2s cubic-bezier(.4, 0, .2, 1),
+              box-shadow .2s cubic-bezier(.4, 0, .2, 1);
+}
+:root .app-main-column > .mobile-header .mobile-brand .avatar {
+  border-radius: 9999px;
+}
+:root .app-main-column > .mobile-header .mobile-header-actions {
+  gap: 4px;
+}
+:root .app-main-column > .mobile-header .mobile-header-actions .site-nav-link,
+:root .app-main-column > .mobile-header .mobile-menu-toggle {
+  width: 36px;
+  height: 36px;
+  border-color: transparent;
+  border-radius: 9999px;
+  background: transparent;
+  transition: color .15s cubic-bezier(.4, 0, .2, 1),
+              background-color .15s cubic-bezier(.4, 0, .2, 1),
+              transform .15s cubic-bezier(.4, 0, .2, 1);
+}
+:root .app-main-column > .mobile-header .mobile-header-actions .site-nav-link:hover,
+:root .app-main-column > .mobile-header .mobile-menu-toggle:hover {
+  color: var(--accent);
+  border-color: transparent;
+  background: rgba(var(--accent-rgb), 0.1);
+}
+:root .app-main-column > .mobile-header .mobile-header-actions .site-nav-link:active,
+:root .app-main-column > .mobile-header .mobile-menu-toggle:active {
+  transform: scale(.9);
+}
+/* 文章阅读进度细条收进胶囊内部，避免直边压在圆角上 */
+:root .app-main-column > .mobile-header .reading-progress {
+  left: 26px;
+  right: 26px;
+  bottom: 3px;
+  height: 2px;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+/* 浮层玻璃：搜索面板（ExSearch 动态注入的样式在后面，必须 !important） */
+.ins-search-container {
+  background: var(--glass-panel-bg) !important;
+  border: 1px solid var(--glass-border) !important;
+  border-radius: 16px !important;
+  -webkit-backdrop-filter: blur(12px) saturate(1.5);
+  backdrop-filter: blur(12px) saturate(1.5);
+  box-shadow: var(--glass-panel-shadow) !important;
+}
+.ins-search .ins-search-input,
+.ins-search .ins-section-container,
+.ins-search .ins-section-wrapper {
+  background: transparent !important;
+}
+.ins-search .ins-search-input {
+  border-bottom: 1px solid var(--glass-border) !important;
+}
+@media screen and (max-width: 559px), screen and (max-height: 479px) {
+  .ins-search-container {
+    background: var(--bg) !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* 返回顶部：玻璃圆钮 */
+.back-to-top-float {
+  background: var(--glass-panel-bg);
+  border-color: var(--glass-border);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4);
+  backdrop-filter: blur(10px) saturate(1.4);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .22);
+}
+
+/* 侧栏菜单面板：半透明底 + 轻模糊 */
+.mobile-menu-panel {
+  background: var(--glass-panel-bg);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+}
+.mobile-menu-panel .mobile-menu-head {
+  background: transparent;
+}
+
+/* 手机端：模糊范围小一点、底色更实，避免低端机掉帧 */
+@media (max-width: 640px) {
+  :root .app-main-column > .mobile-header {
+    background: var(--glass-bg-strong);
+    -webkit-backdrop-filter: blur(8px) saturate(1.3);
+    backdrop-filter: blur(8px) saturate(1.3);
+  }
+}
+
+/* 顶部 3px 流光进度条：点击站内链接后出现，加载完成消失 */
+#page-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  z-index: 9990;
+  pointer-events: none;
+  opacity: 0;
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  transition: opacity .22s cubic-bezier(.2, 0, 0, 1);
+}
+#page-progress.is-active { opacity: 1; }
+#page-progress > span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 55%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--accent) 55%, transparent) 20%, var(--accent) 50%, rgba(var(--accent-2-rgb), .9) 80%, transparent 100%);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--accent) 45%, transparent);
+  transform: translateX(-100%);
+}
+#page-progress.is-active > span {
+  animation: page-progress-shimmer 1.15s cubic-bezier(.4, 0, .2, 1) infinite;
+}
+@keyframes page-progress-shimmer {
+  to { transform: translateX(220%); }
+}
+
+/* 跨页过渡：渐进增强，不支持的浏览器照常整页跳转；主题液体揭示的 data-pour 规则权重更高，互不干扰 */
+@view-transition { navigation: auto; }
+::view-transition-old(root) {
+  animation: vt-page-out .2s cubic-bezier(.4, 0, .2, 1) both;
+}
+::view-transition-new(root) {
+  animation: vt-page-in .24s cubic-bezier(.22, 1, .36, 1) both;
+}
+@keyframes vt-page-out { to { opacity: 0; } }
+@keyframes vt-page-in {
+  from { opacity: 0; transform: translateY(.5rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root .app-main-column > .mobile-header { transition: none; }
+  :root .app-main-column > .mobile-header .mobile-header-actions .site-nav-link,
+  :root .app-main-column > .mobile-header .mobile-menu-toggle { transition: none; }
+  #page-progress > span { animation: none !important; transform: none; opacity: .7; }
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation: none !important; }
+}
+
+/* 不支持 backdrop-filter 的浏览器：退回不透明底，文字照常可读（放在最后，压过手机端降级规则） */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root .app-main-column > .mobile-header { background: var(--surface); }
+  .ins-search-container { background: var(--surface) !important; }
+  .back-to-top-float { background: var(--surface); }
+  .mobile-menu-panel { background: var(--surface-2); }
+}
+

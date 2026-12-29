@@ -1031,6 +1031,92 @@ function initMetricFormat() {
   });
 }
 
+// ---------- 顶部 3px 流光进度条（点击站内链接后出现，加载完成 / 返回后收起） ----------
+function initPageProgress() {
+  var bar = document.getElementById('page-progress');
+  if (!bar) return;
+  var hideTimer = 0;
+
+  function hide() {
+    if (hideTimer) { window.clearTimeout(hideTimer); hideTimer = 0; }
+    bar.classList.remove('is-active');
+  }
+
+  function show() {
+    if (hideTimer) window.clearTimeout(hideTimer);
+    bar.classList.add('is-active');
+    // 兜底：如果链接被别的脚本拦下、页面没真正跳走，8 秒后自动收起
+    hideTimer = window.setTimeout(hide, 8000);
+  }
+
+  document.addEventListener('click', function (event) {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+    if (!link || link.hasAttribute('download') || link.hasAttribute('data-scroll-target')) return;
+    var target = (link.getAttribute('target') || '').toLowerCase();
+    if (target && target !== '_self') return;
+    var href = link.getAttribute('href') || '';
+    if (!href || href.charAt(0) === '#' || /^javascript:/i.test(href)) return;
+    var url;
+    try { url = new URL(link.href, location.href); } catch (e) { return; }
+    if (url.origin !== location.origin) return;
+    // 同页只改 hash / 查询参数（如目录跳转）不算换页
+    if (url.pathname === location.pathname && url.search === location.search) return;
+    show();
+  });
+
+  // pageshow 含从 bfcache 返回；pagehide 覆盖前进 / 后退
+  window.addEventListener('pageshow', hide);
+  window.addEventListener('pagehide', hide);
+}
+
+// ---------- 悬停预取：鼠标在站内链接上停 80ms 后预热目标页 ----------
+function initHoverPrefetch() {
+  if (!document.createElement) return;
+  var prefetched = new Set();
+  var timer = 0;
+
+  function prefetchLink(link) {
+    if (!link || !link.closest) return;
+    if (link.hasAttribute('download')) return;
+    var target = (link.getAttribute('target') || '').toLowerCase();
+    if (target && target !== '_self') return;
+    var href = link.getAttribute('href') || '';
+    if (!href || href.charAt(0) === '#' || /^javascript:/i.test(href)) return;
+    var url;
+    try { url = new URL(link.href, location.href); } catch (e) { return; }
+    if (url.origin !== location.origin) return;
+    if (url.pathname === location.pathname && url.search === location.search) return;
+    if (prefetched.has(url.href)) return;
+    prefetched.add(url.href);
+    var el = document.createElement('link');
+    el.rel = 'prefetch';
+    el.href = url.href;
+    document.head.appendChild(el);
+  }
+
+  function schedule(link) {
+    if (timer) window.clearTimeout(timer);
+    timer = window.setTimeout(function () {
+      timer = 0;
+      prefetchLink(link);
+    }, 80);
+  }
+
+  document.addEventListener('pointerover', function (event) {
+    if (event.pointerType && event.pointerType !== 'mouse') return;
+    var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+    if (link) schedule(link);
+  }, { passive: true });
+  document.addEventListener('pointerout', function () {
+    if (timer) { window.clearTimeout(timer); timer = 0; }
+  }, { passive: true });
+  document.addEventListener('focusin', function (event) {
+    var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+    if (link) prefetchLink(link);
+  }, { passive: true });
+}
+
 function initLayout() {
   normalizeExternalLinks(document);
   initPortalNavVisibility();
@@ -1045,6 +1131,8 @@ function initLayout() {
   initImageFade();
   initHomeLinkReset();
   initMetricFormat();
+  initPageProgress();
+  initHoverPrefetch();
 }
 
 initLayout();
