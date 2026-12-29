@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
+      "url": "https://aihot.news/daily/2026-12-29",
+      "lead": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案从发展、治理和国际合作等方面作出规定，包括建立人工智能协调机制、分级分类治理机制和全生命周期安全风险防治体系，并对关键人工智能治理和安全责任作出规定，同时为各行业应用预留制度空间。",
+      "links": [
+        {
+          "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+          "url": "https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz"
+        },
+        {
+          "title": "蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0",
+          "url": "https://aihot.news/items/fqcccyqzfrpir93mgfx4m1fqk"
+        },
+        {
+          "title": "Codex Cloud 支持在 iPhone 上构建并预览 iOS 应用",
+          "url": "https://aihot.news/items/l1bdh8s2oxl0mxeg6a389beu3"
+        },
+        {
+          "title": "Greg Brockman 用手机在 Codex Cloud 上建成首个 iOS 应用",
+          "url": "https://aihot.news/items/nyqdptkwjw9pydkw9j0mnxg8n"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
@@ -131,30 +155,6 @@
         {
           "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
           "url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
-      "url": "https://aihot.news/daily/2026-12-22",
-      "lead": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
-      "links": [
-        {
-          "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
-          "url": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d"
-        },
-        {
-          "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
-          "url": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka"
-        },
-        {
-          "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
-          "url": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y"
-        },
-        {
-          "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
-          "url": "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2"
         }
       ]
     }
