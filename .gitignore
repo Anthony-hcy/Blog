@@ -7,3 +7,6 @@ dist/
 _tmp/
 .dsh-progress/
 .zcode/
+
+# 本地备份目录（不追踪）
+_archive/
