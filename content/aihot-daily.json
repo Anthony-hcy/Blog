@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码",
+      "url": "https://aihot.news/daily/2026-12-30",
+      "lead": "谷歌官方披露，2026年12月24日至25日其托管 Gemini 模型的独立云端测试环境遭网络入侵，攻击者利用涉及员工凭据的漏洞获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已公开模型的代码副本。",
+      "links": [
+        {
+          "title": "字节 Seed 发布 SeedWorld 1.0 Preview 世界模型",
+          "url": "https://aihot.news/items/ga3x7qdwdbj0we6zu7q1yti6g"
+        },
+        {
+          "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码",
+          "url": "https://aihot.news/items/k9rqtkr4c4kxj6337f2ishzdw"
+        },
+        {
+          "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
+          "url": "https://aihot.news/items/j7zmonp7sv3zdrb3jxmiisst2"
+        },
+        {
+          "title": "Anthropic 就 Claude 应用指纹检测致歉",
+          "url": "https://aihot.news/items/k8hn8oclherk5nylat44sszat"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
@@ -131,30 +155,6 @@
         {
           "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
           "url": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
-      "url": "https://aihot.news/daily/2026-12-23",
-      "lead": "Moonshot AI 发布 Kimi K3.2 Flash，定位更快、更便宜的日常模型，支持 1M 上下文窗口和图像、视频输入，今日起在 Kimi.com、Kimi Work、Kimi Code 和 Kimi app 上线，API 和权重将在未来几周开放。",
-      "links": [
-        {
-          "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
-          "url": "https://aihot.news/items/r7esqa8l2ajp38b7t1g75e2os"
-        },
-        {
-          "title": "Cognition 实测 Claude Opus 5.6 以 57.6% 居 FrontierCode 2.0 编码榜首",
-          "url": "https://aihot.news/items/zfzwxfa91mgzw3tn66ojfjojc"
-        },
-        {
-          "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
-          "url": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815"
-        },
-        {
-          "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
-          "url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp"
         }
       ]
     }
