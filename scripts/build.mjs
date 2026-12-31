@@ -416,6 +416,44 @@ function extractBookwalls(md) {
   return { md: out.join('\n'), blocks };
 }
 
+// ---------- 行级 <center> 写法 ----------
+// 作者习惯写：
+//   <center>
+//   第一行<center>
+//   第二行
+//   </center>
+// 语义是「块内每一行各自居中，遇到 </center> 结束」。
+// 但浏览器把未闭合的 <center> 当块级标签一直嵌套，会让后面所有内容都被居中，
+// 所以渲染前把每行规范成独立的 <center>…</center>，遇到 </center> 就闭合。
+function normalizeCenterLines(md) {
+  if (!/<center\b|<\/center\s*>/i.test(md)) return md; // 没有 center 标签直接返回
+  const lines = md.split('\n');
+  const out = [];
+  let inCenter = false;
+  let fence = ''; // 代码围栏标记（``` / ~~~），围栏内原样输出
+  const tagRe = /<center\b[^>]*>|<\/center\s*>/gi;
+  for (const line of lines) {
+    const fm = /^\s*(`{3,}|~{3,})/.exec(line);
+    if (fm) {
+      if (!fence) fence = fm[1][0];
+      else if (fm[1][0] === fence) fence = '';
+      out.push(line);
+      continue;
+    }
+    if (fence) { out.push(line); continue; }
+    const hasTag = /<center\b|<\/center\s*>/i.test(line);
+    if (!inCenter && !hasTag) { out.push(line); continue; }
+    if (!line.trim()) { out.push(line); continue; } // 空行保留，不改变状态
+    const content = line.replace(/<center\b[^>]*>/gi, '').replace(/<\/center\s*>/gi, '').trim();
+    if (content) out.push(`<center>${content}</center>`);
+    // 按标签出现顺序更新状态：最后一个标签决定这一行结束后是否仍在居中区
+    let m;
+    tagRe.lastIndex = 0;
+    while ((m = tagRe.exec(line))) inCenter = m[0][1] !== '/';
+  }
+  return out.join('\n');
+}
+
 function renderMarkdown(md, depth = 0) {
   // 书影卡片墙 bookwall 围栏先换成占位符（marked 解析完再换回卡片 HTML）
   const bw = extractBookwalls(md);
@@ -425,6 +463,8 @@ function renderMarkdown(md, depth = 0) {
   // （`>甲` / 一个 Tab / `>乙` 会渲染成 <blockquote><p>甲</p><p>乙</p></blockquote>）。
   // 统一清成真空行，引用/段落才按作者写的空行分开；代码块里被清掉也只是空行，无副作用。
   source = source.replace(/^[ \t]+(?=\r?$)/gm, '');
+  // 行级 <center> 写法：块内每行各自居中，遇到 </center> 结束（避免未闭合标签一路嵌套）
+  source = normalizeCenterLines(source);
   let html = marked.parse(source, { renderer });
   // 音乐卡片：{{music <链接>}} → 官方外链播放器 iframe
   // 先处理独立成段（<p>{{music …}}</p>），再处理行内残余
