@@ -1,7 +1,31 @@
 {
   "source": "https://aihot.news/daily",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "url": "https://aihot.news/daily/2026-12-31",
+      "lead": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+      "links": [
+        {
+          "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+          "url": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n"
+        },
+        {
+          "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+          "url": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx"
+        },
+        {
+          "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+          "url": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8"
+        },
+        {
+          "title": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一",
+          "url": "https://aihot.news/items/m4i6sdwo9kool7dr5cmnz7uim"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码",
@@ -131,30 +155,6 @@
         {
           "title": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness",
           "url": "https://aihot.news/items/ns1p8pxhj6f3460xpynl27285"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
-      "url": "https://aihot.news/daily/2026-12-24",
-      "lead": "作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。",
-      "links": [
-        {
-          "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
-          "url": "https://aihot.news/items/hxbj8e55vff0f2q7icfaqk9yr"
-        },
-        {
-          "title": "https://x.com/arena/status/2135240297693266172",
-          "url": "https://aihot.news/items/yj9u3etywnn4jz1cmkhzoidum"
-        },
-        {
-          "title": "蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B",
-          "url": "https://aihot.news/items/qeo4xzr1jnr7j1drko0skwzzt"
-        },
-        {
-          "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
-          "url": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7"
         }
       ]
     }
