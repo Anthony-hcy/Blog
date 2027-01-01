@@ -1605,7 +1605,7 @@ figure.pswp-item figcaption {
 .article-body hr {
   display: block;
   border: 0;
-  margin: 2.24em auto;
+  margin: 7px auto;
 }
 
 .entry-memo .memo-content hr::before,
