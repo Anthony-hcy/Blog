@@ -539,7 +539,7 @@ a { color: inherit; text-decoration: none; }
   font-family: var(--serif);
   font-size: 20px;
   font-weight: 600;
-  margin: 40px 0 16px;
+  margin: 18px 0 16px;
   letter-spacing: -0.2px;
 }
 .article-body h2::before {
@@ -554,7 +554,7 @@ a { color: inherit; text-decoration: none; }
 .article-body h3 {
   font-size: 16px;
   font-weight: 600;
-  margin: 32px 0 12px;
+  margin: 14px 0 12px;
 }
 .article-body pre {
   background: #121010;
@@ -1514,10 +1514,6 @@ figure.pswp-item figcaption {
 .about-intro.article-body {
   padding-top: 24px;
   padding-bottom: 28px;
-}
-
-.about-intro.article-body h2 {
-  margin-top: 30px;
 }
 
 .about-friends-grid {
