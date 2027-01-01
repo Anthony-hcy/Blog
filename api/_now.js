@@ -15,7 +15,12 @@ export function json(res, status, body, cacheSeconds) {
 }
 
 // 只允许本站页面调用（防止被别人当成免费代理刷豆瓣，把 Vercel 的出口 IP 打黑）
+// 全站 <meta name="referrer" content="no-referrer"> 会让同源请求也不带 Referer，
+// 所以先认浏览器自动带的 Sec-Fetch-Site: same-origin（页面脚本改不了这个头），
+// 没有这个头时再回退原来的 Referer / Origin 校验（curl、旧浏览器等）。
 export function sameSite(req) {
+  const site = String(req.headers['sec-fetch-site'] || '').toLowerCase();
+  if (site === 'same-origin') return true;
   const ref = String(req.headers.referer || req.headers.origin || '');
   if (!ref) return false;
   return /^https?:\/\/([\w-]+\.)*(haelcy\.cn|vercel\.app|localhost|127\.0\.0\.1)(:\d+)?(\/|$)/i.test(ref);
