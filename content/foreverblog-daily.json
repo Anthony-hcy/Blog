@@ -1,7 +1,12 @@
 {
   "source": "https://www.foreverblog.cn/daily.html",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-02",
+      "title": "《2026 年度总结》",
+      "url": "https://blog.pet111.cn/archives/661/"
+    },
     {
       "date": "2027-01-01",
       "title": "告别2026",
@@ -31,11 +36,6 @@
       "date": "2026-12-27",
       "title": "2026 年度总结",
       "url": "https://battlele.com/2026-review/"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "遥远的海色",
-      "url": "https://nalanyinyun.work/posts/%E9%81%A5%E8%BF%9C%E7%9A%84%E6%B5%B7%E8%89%B2/"
     }
   ]
 }
